@@ -187,7 +187,7 @@
       },
       {
         "question": "Was, wenn die KI einen Fehler macht?",
-        "answer": "Jede Änderung wird als eigene Version gespeichert. Sie sagen der KI, dass sie die letzte Änderung rückgängig machen soll, und alles ist wie vorher. Mit Betreuung und Hosting schauen wir auf Wunsch selbst drauf."
+        "answer": "Jede Änderung wird als eigene Version gespeichert. Ohne Betreuung sagen Sie der KI, dass sie die letzte Änderung rückgängig machen soll. Mit Betreuung und Hosting machen wir die Korrektur für Sie."
       },
       {
         "question": "Wem gehört die Website?",
@@ -195,7 +195,7 @@
       },
       {
         "question": "Was kostet das Hosting?",
-        "answer": "Zwei Wege: Sie hosten selbst, zum Beispiel bei <a href=\"https://deploybase.eu/\" target=\"_blank\" rel=\"noopener noreferrer\">deploybase</a> (oft kostenlos bis ab 9 € monatlich) oder <a href=\"https://vercel.com/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">Vercel</a>, ohne Aufschlag von uns. Oder Sie buchen Betreuung und Hosting für 39 € netto pro Monat: wir übernehmen Hosting (DSGVO-konform und sicher) und Support. Domain und E-Mail bleiben in beiden Fällen bei Ihnen."
+        "answer": "Zwei Wege: Sie hosten selbst, zum Beispiel bei <a href=\"https://deploybase.eu/\" target=\"_blank\" rel=\"noopener noreferrer\">deploybase</a> (oft kostenlos bis ab 9 € monatlich) oder <a href=\"https://vercel.com/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">Vercel</a>, ohne Aufschlag von uns. Oder Sie buchen Betreuung und Hosting für 39 € netto pro Monat: wir übernehmen Hosting (DSGVO-konform und sicher) und Ihre laufenden Inhaltsänderungen. Domain und E-Mail bleiben in beiden Fällen bei Ihnen."
       },
       {
         "question": "Können Sie meine bestehende Website übernehmen?",

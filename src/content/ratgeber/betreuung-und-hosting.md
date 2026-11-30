@@ -1,14 +1,14 @@
 ---
 title: "Betreuung und Hosting: Brauchen Sie das, oder reicht die Website allein?"
-description: "Ob 39 Euro netto im Monat für Betreuung und Hosting sinnvoll sind, was darin steckt und warum Domain und E-Mail bei Ihnen bleiben."
-answer: "Nein. Die Website läuft auch ohne Betreuung, in Ihrem eigenen Konto. Die 39 Euro netto im Monat sind die ruhige Variante: Wir hosten, prüfen einmal im Monat die Technik, helfen per E-Mail und machen eine kleine Änderung. Domain und E-Mail bleiben bei Ihnen. Per Chat ändern Sie weiterhin selbst. Monatlich kündbar."
+description: "Ob 39 Euro netto im Monat für Betreuung und Hosting sinnvoll sind: Hosting, Technik-Check und laufende Inhaltsänderungen, die wir für Sie machen."
+answer: "Nein. Die Website läuft auch ohne Betreuung, in Ihrem eigenen Konto. Die 39 Euro netto im Monat sind die ruhige Variante: Wir hosten, prüfen einmal im Monat die Technik und übernehmen Ihre laufenden Inhaltsänderungen. Domain und E-Mail bleiben bei Ihnen. Umbauten und neue Funktionen sind nicht dabei. Monatlich kündbar."
 seoTitle: "Betreuung und Hosting für 39 €: Brauchen Sie das? | uixandy"
-seoDescription: "39 € netto im Monat für Betreuung und Hosting: Was enthalten ist, wann Selbst-Hosten reicht und warum Domain und E-Mail bei Ihnen bleiben."
+seoDescription: "39 € netto im Monat: Hosting, Technik-Check und laufende Inhaltsänderungen von uns. Wann Selbst-Hosten reicht und warum Domain und E-Mail bei Ihnen bleiben."
 pubDate: 2026-11-30
 draft: false
 ---
 
-Nein, Betreuung und Hosting brauchen Sie nicht, damit die Website online bleibt. Sie können sie in Ihrem eigenen Konto hosten und Texte weiterhin per Chat ändern. Die 39 Euro netto im Monat sind die ruhige Variante, wenn Sie Hosting, einen monatlichen Technik-Check und eine kleine Inhaltsänderung nicht selbst tragen wollen. Domain und E-Mail-Postfach gehören nicht dazu. Beides bleibt bei Ihnen. Kündigen können Sie monatlich zum Monatsende, per E-Mail.
+Nein, Betreuung und Hosting brauchen Sie nicht, damit die Website online bleibt. Sie können sie in Ihrem eigenen Konto hosten und Texte weiterhin per Chat ändern. Die 39 Euro netto im Monat sind die ruhige Variante, wenn Sie Hosting, den Technik-Check und laufende Inhaltsänderungen abgeben wollen. Sie schreiben uns kurz, was sich ändern soll. Den Rest erledigen wir. Domain und E-Mail-Postfach gehören nicht dazu. Beides bleibt bei Ihnen. Kündigen können Sie monatlich zum Monatsende, per E-Mail.
 
 Dieser Beitrag erklärt das Angebot in Alltagssprache. Er ist keine Rechtsberatung. Was vertraglich gilt, steht in den [AGB](/agb/). Wenn sich Preis oder Leistung ändern, gilt die Seite [Preise](/preise/), nicht dieser Text.
 
@@ -29,8 +29,7 @@ Betreuung und Hosting ist optional und wird monatlich im Voraus berechnet, sowei
 
 - **Hosting der Website.** In der Leistungsbeschreibung heißt das Hosting DSGVO-konform und sicher. Was das in Ihrem Einzelfall rechtlich bedeutet, steht hier nicht. Dafür sind AGB und [Datenschutzerklärung](/datenschutz/) da.
 - **Ein Technik- und Sicherheits-Check im Monat.**
-- **Hilfe per E-Mail**, wenn die Pflege per KI hakt.
-- **Eine kleine Inhaltsänderung im Monat**, die wir für Sie machen.
+- **Laufende Inhaltsänderungen**, die wir für Sie machen. Zum Beispiel Texte, Bilder, Preise oder Öffnungszeiten. Sie schreiben uns kurz Bescheid.
 - **Übergabe der Website-Daten auf Wunsch**, nachdem Sie gekündigt haben, damit Sie bei einem anderen Anbieter weiterarbeiten können.
 
 39 Euro netto mal zwölf sind 468 Euro netto im Jahr, zuzüglich 19 Prozent Mehrwertsteuer. Über drei Jahre sind das 1.404 Euro netto. Das ist die Rechnung für diese Leistung, nicht für den Bau der Website. Den Bau zahlen Sie einmalig: Start 990 Euro oder Individuell 1.490 Euro, jeweils netto.
@@ -46,7 +45,7 @@ In den AGB ist ausdrücklich ausgenommen, was über diese Betreuung hinausgeht:
 - ein komplett neuer Text, professionelle Fotos oder ein Logo
 - das Abo bei Ihrem KI-Anbieter
 
-Eine kleine Inhaltsänderung ist zum Beispiel ein Satz, ein Preis oder ein Hinweis auf der Seite. Ein neues Formular, eine zweite Sprache oder ein Umbau der Struktur sind es nicht. Liegt etwas dazwischen, schreiben Sie kurz. Wir sagen dann, ob es in den Monat fällt oder ein eigener Auftrag ist. Eine Minutengrenze nennen wir hier nicht, weil der Vertrag keine nennt.
+Laufende Inhaltsänderungen sind zum Beispiel neue Öffnungszeiten, ein Preis, ein Foto oder ein Absatz auf einer bestehenden Seite. Ein neues Formular, eine zweite Sprache oder ein Umbau der Struktur sind es nicht. Liegt etwas dazwischen, schreiben Sie kurz. Wir sagen dann, ob es zur Betreuung gehört oder ein eigener Auftrag ist.
 
 ## Domain und E-Mail bleiben bei Ihnen
 
@@ -64,23 +63,23 @@ Bleiben die Adressen gleich, ist ein Hosterwechsel für Google keine neue Websit
 
 Praktisch heißt das: Erst die neue Umgebung prüfen, dann die Domain darauf zeigen lassen, den alten Platz erst abschalten, wenn die Seiten dort antworten. Wer Adressen umbaut, leitet alte auf neue weiter. Dazu mehr im Beitrag zum [Baukasten](/ratgeber/baukasten-oder-eigene-website/).
 
-## Was Sie selbst weiterhin tun
+## Was Sie selbst weiterhin tun können
 
-Auch mit Betreuung schreiben Sie Ihrer KI, was sich ändern soll. Öffnungszeiten, ein Preis, ein Foto: Das bleibt Ihr Alltag, nicht unserer. Wie das geht, steht unter [So funktioniert's](/so-funktionierts/) und im Beitrag [Website-Texte selbst ändern](/ratgeber/website-texte-selbst-aendern/).
+Ohne Betreuung ändern Sie Texte und Bilder selbst, per Chat oder im Editor. Wie das geht, steht unter [So funktioniert's](/so-funktionierts/) und im Beitrag [Website-Texte selbst ändern](/ratgeber/website-texte-selbst-aendern/).
 
-Die eine Änderung pro Monat ist der Puffer, wenn Sie etwas nicht selbst anfassen wollen oder die KI gerade nicht weiterkommt. Sie ersetzt nicht die Pflege, für die die Website gebaut ist.
+Mit Betreuung müssen Sie das nicht. Sie schreiben uns kurz, was sich ändern soll. Wir setzen es um. Die Website bleibt so gebaut, dass Chat-Pflege möglich ist. Sie ist nur nicht mehr Ihr Alltag, wenn Sie Betreuung gebucht haben.
 
 ## Für wen was passt
 
 | Frage | Selbst hosten | Betreuung und Hosting |
 |---|---|---|
 | Wo läuft die Website? | In Ihrem Konto | Bei uns, monatlich kündbar |
-| Wer ändert Texte? | Sie, per Chat | Sie per Chat, plus eine kleine Änderung von uns |
+| Wer ändert Texte? | Sie, per Chat | Wir, nach Ihrer kurzen Nachricht |
 | Wer prüft die Technik? | Sie oder Ihr Hoster | Wir, einmal im Monat |
 | Wo liegen Domain und E-Mail? | Bei Ihnen | Bei Ihnen, nicht im Paket |
 | Was zahlen Sie laufend? | Hoster, Domain, E-Mail, KI-Abo | 39 € netto im Monat, plus Domain, E-Mail und KI-Abo |
 
-Selbst hosten ist kein Spartrick um jeden Preis. Es ist die richtige Wahl, wenn Sie die Rechnung und den gelegentlichen Blick selbst übernehmen. Betreuung ist die richtige Wahl, wenn Sie genau das abgeben wollen und die Grenze kennen: eine kleine Änderung, kein Umbau.
+Selbst hosten ist kein Spartrick um jeden Preis. Es ist die richtige Wahl, wenn Sie die Rechnung und die Änderungen selbst übernehmen. Betreuung ist die richtige Wahl, wenn Sie Hosting und laufende Änderungen abgeben wollen. Umbauten und neue Funktionen bleiben ein eigener Auftrag.
 
 WordPress-Pflege ist ein anderes Thema, mit Updates und Zusatzprogrammen. Was davon im Jahr kosten kann, steht im Beitrag [Was WordPress-Pflege kostet](/ratgeber/wordpress-pflege-kosten/).
 

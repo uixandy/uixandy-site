@@ -20,7 +20,7 @@ const outcomes = [
   { id: "gespraech", ...results.gespraech, pkg: null, stripe: "", showPrice: false },
   { id: "shop", ...results.shop, pkg: null, stripe: "", showPrice: false },
 ];
-const TOTAL = 5;
+const TOTAL = 4;
 ---
 
 <BaseLayout title={seo.title} description={seo.description} ogImage={seo.ogImage}>
@@ -86,8 +86,16 @@ const TOTAL = 5;
               }
             </ul>
             <p class="an__unreachable" data-an-unreachable hidden>{analyze.unreachable}</p>
+            <div class="an__uncertain" data-an-uncertain hidden>
+              <p class="an__uncertain-title"><Icon name="sparkle" size={16} />{analyze.uncertainHeading}</p>
+              <p class="an__uncertain-text" data-an-uncertain-text></p>
+              <div class="an__uncertain-actions">
+                <Button type="button" size="lg" arrow data-an-uncertain-ok>{analyze.uncertainConfirm}</Button>
+                <button type="button" class="step__link" data-an-uncertain-edit>{analyze.uncertainAdjust}</button>
+              </div>
+            </div>
             <p class="an__note">{analyze.disclaimer}</p>
-            <div class="step__actions">
+            <div class="step__actions" data-an-continue-wrap>
               <div class="step__actions-end">
                 <Button type="button" size="lg" arrow data-an-continue disabled>{form.nextLabel}</Button>
                 <button type="button" class="step__link" data-an-other>{analyze.otherUrl}</button>
@@ -145,48 +153,15 @@ const TOTAL = 5;
             {
               form.timingOptions.map((o) => (
                 <label class="option">
-                  <input type="radio" name="zeitraum" value={o.value} data-auto />
-                  <span>{o.label}<Icon name="arrowRight" size={18} /></span>
+                  <input type="radio" name="zeitraum" value={o.value} data-timing />
+                  <span>{o.label}</span>
                 </label>
               ))
             }
           </div>
-          <div class="step__actions step__actions--bare"></div>
-        </fieldset>
-
-        <fieldset class="step" data-step="5">
-          <legend class="step__q">{form.contactLabel}</legend>
-          <div class="fields">
-            <label class="field-label">
-              {form.nameLabel}
-              <input class="field" type="text" name="name" autocomplete="name" required />
-            </label>
-            <label class="field-label">
-              {form.emailLabel}
-              <input class="field" type="email" name="email" autocomplete="email" required />
-            </label>
-          </div>
-          <details class="more">
-            <summary>{form.moreLabel}</summary>
-            <div class="fields">
-              <label class="field-label fields__full">
-                {form.companyLabel}
-                <input class="field" type="text" name="firma" autocomplete="organization" />
-              </label>
-              <label class="field-label fields__full">
-                {form.messageLabel}
-                <textarea class="field" name="nachricht" rows="3"></textarea>
-              </label>
-            </div>
-          </details>
-          <label class="consent">
-            <input type="checkbox" name="einwilligung" value="ja" required />
-            <span>{form.consentText} Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</span>
-          </label>
-          <p class="check__error" data-error hidden role="alert"></p>
           <div class="step__actions">
             <div class="step__actions-end">
-              <Button type="submit" size="lg" arrow data-submit data-sending={form.sendingLabel}>{form.submitLabel}</Button>
+              <Button type="button" size="lg" arrow data-timing-next disabled>{form.nextLabel}</Button>
             </div>
           </div>
         </fieldset>
@@ -202,7 +177,7 @@ const TOTAL = 5;
       {
         outcomes.map((o) => (
           <article class="result__card" data-outcome={o.id} hidden>
-            <p class="result__sent">
+            <p class="result__sent" data-sent hidden>
               <Icon name="checkCircle" size={20} />
               {results.sentNote}
             </p>
@@ -245,6 +220,60 @@ const TOTAL = 5;
           </article>
         ))
       }
+
+      <form
+        class="quote"
+        data-quote
+        action={site.booking.formEndpoint}
+        method="POST"
+        novalidate
+        data-error-text={form.errorText}
+      >
+        <input type="hidden" name="_subject" value="Neuer Website-Check (uixandy.com)" />
+        <input type="hidden" name="interesse" value="" data-quote-interest />
+        <input type="hidden" name="empfehlung" value="" data-quote-recommendation />
+        <input type="hidden" name="analyse" value="" data-quote-analysis />
+        <input type="hidden" name="website" value="" data-quote-website />
+        <input type="hidden" name="seiten" value="" data-quote-pages />
+        <input type="hidden" name="funktionen" value="" data-quote-features />
+        <input type="hidden" name="zeitraum" value="" data-quote-timing />
+        <p class="check__hp" aria-hidden="true">
+          <label>Nicht ausfüllen <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
+        </p>
+        <h3 class="quote__heading">{results.quoteHeading ?? form.contactLabel}</h3>
+        <p class="quote__lead">{form.contactLabel}</p>
+        <div class="fields">
+          <label class="field-label">
+            {form.nameLabel}
+            <input class="field" type="text" name="name" autocomplete="name" required />
+          </label>
+          <label class="field-label">
+            {form.emailLabel}
+            <input class="field" type="email" name="email" autocomplete="email" required />
+          </label>
+        </div>
+        <details class="more">
+          <summary>{form.moreLabel}</summary>
+          <div class="fields">
+            <label class="field-label fields__full">
+              {form.companyLabel}
+              <input class="field" type="text" name="firma" autocomplete="organization" />
+            </label>
+            <label class="field-label fields__full">
+              {form.messageLabel}
+              <textarea class="field" name="nachricht" rows="3"></textarea>
+            </label>
+          </div>
+        </details>
+        <label class="consent">
+          <input type="checkbox" name="einwilligung" value="ja" required />
+          <span>{form.consentText} Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</span>
+        </label>
+        <p class="check__error" data-error hidden role="alert"></p>
+        <div class="quote__actions">
+          <Button type="submit" size="lg" arrow data-submit data-sending={form.sendingLabel}>{form.submitLabel}</Button>
+        </div>
+      </form>
     </div>
   </Section>
 </BaseLayout>
@@ -254,9 +283,10 @@ const TOTAL = 5;
 
   const wiz = document.querySelector<HTMLElement>("[data-wiz]");
   const form = document.querySelector<HTMLFormElement>("[data-check]");
+  const quote = document.querySelector<HTMLFormElement>("[data-quote]");
   const result = document.querySelector<HTMLElement>("[data-result]");
-  const errorEl = document.querySelector<HTMLElement>("[data-error]");
-  const submit = form?.querySelector<HTMLButtonElement>("[data-submit]");
+  const errorEl = quote?.querySelector<HTMLElement>("[data-error]");
+  const submit = quote?.querySelector<HTMLButtonElement>("[data-submit]");
   const submitText = submit?.querySelector("span");
   const submitLabel = submitText?.textContent ?? "";
   const steps = Array.from(form?.querySelectorAll<HTMLFieldSetElement>("[data-step]") ?? []);
@@ -265,6 +295,63 @@ const TOTAL = 5;
   const back = form?.querySelector<HTMLButtonElement>("[data-back]");
   const featuresNext = form?.querySelector<HTMLButtonElement>("[data-features-next]");
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const withParams = (href: string, add: Record<string, string>) => {
+    try {
+      const url = new URL(href);
+      Object.entries(add).forEach(([k, v]) => v && url.searchParams.set(k, v));
+      return url.toString();
+    } catch {
+      return href;
+    }
+  };
+
+  const showError = (msg: string) => {
+    if (!errorEl) return;
+    errorEl.textContent = msg;
+    errorEl.hidden = false;
+  };
+
+  const setQuoteField = (key: string, value: string) => {
+    const el = quote?.querySelector<HTMLInputElement>(`[data-quote-${key}]`);
+    if (el) el.value = value;
+  };
+
+  const revealOutcome = () => {
+    if (!form || !result) return;
+    const data = new FormData(form);
+    const pages = String(data.get("seiten") ?? "");
+    const features = data.getAll("funktionen").map(String);
+    if (!pages) {
+      show(1, -1);
+      return;
+    }
+
+    const outcome = recommend(pages, features);
+    const interest = form.querySelector<HTMLInputElement>("[data-interest]")?.value ?? "";
+    const analysis = form.querySelector<HTMLInputElement>("[data-analysis]")?.value ?? "";
+    const website = form.querySelector<HTMLInputElement>("[data-website]")?.value ?? "";
+    const timing = String(data.get("zeitraum") ?? "");
+
+    const rec = form.querySelector<HTMLInputElement>("[data-recommendation]");
+    if (rec) rec.value = outcome;
+    setQuoteField("interest", interest);
+    setQuoteField("recommendation", outcome);
+    setQuoteField("analysis", analysis);
+    setQuoteField("website", website);
+    setQuoteField("pages", pages);
+    setQuoteField("features", features.join(", ") || "keine");
+    setQuoteField("timing", timing);
+
+    result.querySelectorAll<HTMLElement>("[data-outcome]").forEach((card) => {
+      card.hidden = card.dataset.outcome !== outcome;
+    });
+
+    if (wiz) wiz.hidden = true;
+    result.hidden = false;
+    result.focus();
+    result.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+  };
 
   /** Extras that count toward Individuell / Gespräch. Shop is decline, not an extra. */
   const EXTRAS = ["blog", "jobs", "sprachen", "termine", "rechner", "formulare", "login"];
@@ -321,7 +408,16 @@ const TOTAL = 5;
     const t = JSON.parse(wiz.dataset.analyzeTexts ?? "{}");
     let analyzedHost = "";
 
-    const fill = (s: string, n: number | string) => String(s ?? "").replace("{n}", String(n));
+    const fill = (s: string, vars: Record<string, string | number> | number | string) => {
+      let out = String(s ?? "");
+      if (typeof vars === "object") {
+        Object.entries(vars).forEach(([k, v]) => {
+          out = out.replace(new RegExp(`\\{${k}\\}`, "g"), String(v));
+        });
+        return out;
+      }
+      return out.replace("{n}", String(vars));
+    };
 
     const setRow = (key: string, value: string) => {
       const row = anPanel?.querySelector<HTMLElement>(`[data-an-row="${key}"]`);
@@ -329,6 +425,50 @@ const TOTAL = 5;
       row.classList.add("is-done");
       const v = row.querySelector<HTMLElement>("[data-an-value]");
       if (v) v.textContent = value;
+    };
+
+    const pagesLabel = (data: any) => {
+      if (typeof data.pages !== "number") {
+        return data.linkedPages ? fill(t.pagesLinks, data.linkedPages) : t.pagesUnknown;
+      }
+      const base =
+        data.pagesSource === "nav" || data.pagesSource === "links"
+          ? fill(t.pagesLinks, data.pages)
+          : fill(t.pagesSitemap, data.pages);
+      if (data.orphanPages >= 2 && t.pagesOrphan) {
+        return `${base}. ${fill(t.pagesOrphan, data.orphanPages)}`;
+      }
+      return base;
+    };
+
+    const uncertainBox = anPanel?.querySelector<HTMLElement>("[data-an-uncertain]");
+    const uncertainText = anPanel?.querySelector<HTMLElement>("[data-an-uncertain-text]");
+    const continueWrap = anPanel?.querySelector<HTMLElement>("[data-an-continue-wrap]");
+
+    const showUncertain = (data: any) => {
+      const items: any[] = Array.isArray(data.uncertain) ? data.uncertain : [];
+      const pageIssue = items.find((u) => u.kind === "pages-orphan" || u.kind === "pages-mismatch");
+      if (!uncertainBox || !pageIssue || !t.uncertainPages) {
+        uncertainBox?.setAttribute("hidden", "");
+        if (continueWrap) continueWrap.hidden = false;
+        return false;
+      }
+      if (uncertainText) {
+        uncertainText.textContent = fill(t.uncertainPages, {
+          live: pageIssue.live ?? data.pages ?? "?",
+          sitemap: pageIssue.sitemap ?? data.sitemapPages ?? "?",
+          orphan: pageIssue.count ?? data.orphanPages ?? "?",
+        });
+      }
+      uncertainBox.hidden = false;
+      if (continueWrap) continueWrap.hidden = true;
+      return true;
+    };
+
+    const dismissUncertain = () => {
+      uncertainBox?.setAttribute("hidden", "");
+      if (continueWrap) continueWrap.hidden = false;
+      anContinue?.focus({ preventScroll: true });
     };
 
     const pagesNext = form.querySelector<HTMLButtonElement>("[data-pages-next]");
@@ -380,6 +520,8 @@ const TOTAL = 5;
         if (v) v.textContent = t.working ?? "";
       });
       anPanel.querySelector<HTMLElement>("[data-an-unreachable]")?.setAttribute("hidden", "");
+      uncertainBox?.setAttribute("hidden", "");
+      if (continueWrap) continueWrap.hidden = false;
       const hostEl = anPanel.querySelector<HTMLElement>("[data-an-host]");
       if (hostEl) hostEl.textContent = raw.replace(/^https?:\/\//i, "").replace(/\/.*$/, "");
 
@@ -418,7 +560,7 @@ const TOTAL = 5;
         const featureText = (data.features ?? []).map((f: string) => t.features?.[f] ?? f).join(", ");
         const filled: [string, string][] = [
           ["system", data.cms?.label ?? t.noSystem],
-          ["pages", typeof data.pages === "number" ? fill(t.pagesSitemap, data.pages) : data.linkedPages ? fill(t.pagesLinks, data.linkedPages) : t.pagesUnknown],
+          ["pages", pagesLabel(data)],
           ["features", featureText || t.noFeatures],
           ["speed", data.speed?.score != null ? fill(t.speedScore, data.speed.score) : t.speedUnknown],
         ];
@@ -432,12 +574,18 @@ const TOTAL = 5;
         if (analysisField) {
           analysisField.value = [
             `System: ${data.cms?.label ?? "unbekannt"}`,
-            `Seiten: ${data.pages ?? "?"} (Sitemap), ${data.linkedPages ?? "?"} verlinkt`,
+            `Seiten: ${data.pages ?? "?"} (${data.pagesSource ?? "?"}), Sitemap ${data.sitemapPages ?? "?"}, Altlasten ${data.orphanPages ?? 0}`,
             `Funktionen: ${featureText || "keine"}`,
             `Sprachen: ${data.languages ?? 1}`,
             `Ladezeit: ${data.speed?.score ?? "?"}${data.speed?.source ? ` (${data.speed.source})` : ""}`,
           ].join(" | ");
         }
+        const needsConfirm = showUncertain(data);
+        if (waitEl) waitEl.hidden = true;
+        analyzedHost = raw;
+        anContinue.disabled = false;
+        if (!needsConfirm) anContinue.focus({ preventScroll: true });
+        return;
       }
       if (waitEl) waitEl.hidden = true;
       analyzedHost = raw;
@@ -470,9 +618,20 @@ const TOTAL = 5;
 
     anContinue?.addEventListener("click", () => show(current + 1));
 
+    form.querySelector("[data-an-uncertain-ok]")?.addEventListener("click", () => {
+      dismissUncertain();
+      show(current + 1);
+    });
+    form.querySelector("[data-an-uncertain-edit]")?.addEventListener("click", () => {
+      dismissUncertain();
+      show(current + 1);
+    });
+
     form.querySelector("[data-an-other]")?.addEventListener("click", () => {
       if (anPanel) anPanel.hidden = true;
       if (urlPanel) urlPanel.hidden = false;
+      uncertainBox?.setAttribute("hidden", "");
+      if (continueWrap) continueWrap.hidden = false;
       urlInput?.focus();
     });
 
@@ -487,11 +646,16 @@ const TOTAL = 5;
     );
     syncPagesNext();
 
-    form.querySelectorAll<HTMLInputElement>("[data-auto]").forEach((input) =>
-      input.addEventListener("click", () => {
-        window.setTimeout(() => show(current + 1), reduced ? 0 : 260);
-      }),
+    const timingNext = form.querySelector<HTMLButtonElement>("[data-timing-next]");
+    const syncTimingNext = () => {
+      if (!timingNext) return;
+      timingNext.disabled = !form.querySelector<HTMLInputElement>("input[name=zeitraum]:checked");
+    };
+    form.querySelectorAll<HTMLInputElement>("[data-timing]").forEach((input) =>
+      input.addEventListener("change", syncTimingNext),
     );
+    syncTimingNext();
+    timingNext?.addEventListener("click", revealOutcome);
 
     form.querySelectorAll<HTMLInputElement>("[data-feature]").forEach((input) =>
       input.addEventListener("change", () => {
@@ -504,60 +668,35 @@ const TOTAL = 5;
     );
 
     back?.addEventListener("click", () => show(current - 1, -1));
+    form.addEventListener("submit", (event) => event.preventDefault());
   }
 
   const params = new URLSearchParams(location.search);
   const interest = form?.querySelector<HTMLInputElement>("[data-interest]");
   if (interest) interest.value = params.get("paket") ?? "";
+  setQuoteField("interest", params.get("paket") ?? "");
 
-  const withParams = (href: string, add: Record<string, string>) => {
-    try {
-      const url = new URL(href);
-      Object.entries(add).forEach(([k, v]) => v && url.searchParams.set(k, v));
-      return url.toString();
-    } catch {
-      return href;
-    }
-  };
-
-  const showError = (msg: string) => {
-    if (!errorEl) return;
-    errorEl.textContent = msg;
-    errorEl.hidden = false;
-  };
-
-  form?.addEventListener("submit", async (event) => {
+  quote?.addEventListener("submit", async (event) => {
     event.preventDefault();
-    if (!form || !result || !submit) return;
+    if (!quote || !result || !submit) return;
     if (errorEl) errorEl.hidden = true;
 
-    const data = new FormData(form);
+    const data = new FormData(quote);
     if (data.get("_gotcha")) return;
 
-    const pages = String(data.get("seiten") ?? "");
-    const features = data.getAll("funktionen").map(String);
     const name = String(data.get("name") ?? "").trim();
     const email = String(data.get("email") ?? "").trim();
-
-    if (!pages) {
-      show(1, -1);
-      return;
-    }
 
     if (!name || !/^\S+@\S+\.\S+$/.test(email) || !data.get("einwilligung")) {
       showError("Bitte füllen Sie Name und E-Mail aus und setzen Sie den Haken bei der Einwilligung.");
       return;
     }
 
-    const outcome = recommend(pages, features);
-    data.set("empfehlung", outcome);
-    data.set("funktionen", features.join(", ") || "keine");
-
     submit.disabled = true;
     if (submitText) submitText.textContent = submit.dataset.sending ?? "Wird gesendet …";
 
     try {
-      const res = await fetch(form.action, {
+      const res = await fetch(quote.action, {
         method: "POST",
         body: data,
         headers: { Accept: "application/json" },
@@ -566,22 +705,20 @@ const TOTAL = 5;
     } catch {
       submit.disabled = false;
       if (submitText) submitText.textContent = submitLabel;
-      showError(form.dataset.errorText ?? "");
+      showError(quote.dataset.errorText ?? "");
       return;
     }
 
-    result.querySelectorAll<HTMLElement>("[data-outcome]").forEach((card) => {
-      card.hidden = card.dataset.outcome !== outcome;
-    });
     result.querySelectorAll<HTMLAnchorElement>("[data-stripe]").forEach((a) => {
       a.href = withParams(a.href, { prefilled_email: email });
     });
     result.querySelectorAll<HTMLAnchorElement>("[data-cal]").forEach((a) => {
       a.href = withParams(a.href, { name, email });
     });
-
-    if (wiz) wiz.hidden = true;
-    result.hidden = false;
+    result.querySelectorAll<HTMLElement>("[data-sent]").forEach((el) => {
+      el.hidden = false;
+    });
+    quote.hidden = true;
     result.focus();
     result.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
   });
@@ -706,10 +843,6 @@ const TOTAL = 5;
     justify-content: flex-end;
     gap: var(--ux-space-4) var(--ux-space-5);
     margin-left: auto;
-  }
-
-  .step__actions--bare:not(:has(.wiz__back:not([hidden]))) {
-    display: none;
   }
 
   .wiz:not(.is-wizard) :global([data-next]),
@@ -870,6 +1003,40 @@ const TOTAL = 5;
     background: var(--ux-surface);
     font-size: var(--ux-text-sm);
     color: var(--ux-navy-deep);
+  }
+
+  .an__uncertain {
+    margin-top: var(--ux-space-5);
+    padding: var(--ux-space-5);
+    border: 1px solid rgb(0 134 111 / 0.35);
+    border-radius: var(--ux-radius-md);
+    background: rgb(0 195 160 / 0.08);
+  }
+
+  .an__uncertain[hidden] {
+    display: none;
+  }
+
+  .an__uncertain-title {
+    display: flex;
+    gap: var(--ux-space-2);
+    align-items: center;
+    margin: 0;
+    font-weight: 700;
+    color: var(--ux-teal-ink);
+  }
+
+  .an__uncertain-text {
+    margin: var(--ux-space-3) 0 0;
+    color: var(--ux-navy-deep);
+  }
+
+  .an__uncertain-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--ux-space-3);
+    align-items: center;
+    margin-top: var(--ux-space-5);
   }
 
   .an :global(button[disabled]) {
@@ -1152,6 +1319,10 @@ const TOTAL = 5;
     font-weight: 700;
   }
 
+  .result__sent[hidden] {
+    display: none;
+  }
+
   .result__card h2 {
     color: var(--ux-on-dark);
   }
@@ -1202,5 +1373,40 @@ const TOTAL = 5;
     margin-top: var(--ux-space-5);
     font-size: var(--ux-text-sm);
     color: var(--ux-on-dark-muted);
+  }
+
+  .quote {
+    margin-top: var(--ux-space-8);
+    padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+    border-radius: var(--ux-radius-lg);
+    background: var(--ux-bg);
+    border: 1px solid var(--ux-border);
+    box-shadow: var(--ux-shadow-md);
+  }
+
+  .quote[hidden] {
+    display: none;
+  }
+
+  .quote__heading {
+    margin: 0;
+    font-family: var(--ux-font-display);
+    font-size: var(--ux-text-xl);
+    color: var(--ux-navy-deep);
+  }
+
+  .quote__lead {
+    margin: var(--ux-space-2) 0 0;
+    color: var(--ux-muted);
+  }
+
+  .quote .fields,
+  .quote .more,
+  .quote .consent {
+    margin-top: var(--ux-space-5);
+  }
+
+  .quote__actions {
+    margin-top: var(--ux-space-6);
   }
 </style>

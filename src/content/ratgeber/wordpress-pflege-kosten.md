@@ -9,7 +9,7 @@ updatedDate: 2026-11-30
 draft: false
 faq:
   - question: "Was kostet ein WordPress-Wartungsvertrag im Monat?"
-    answer: "Das steht in Ihrem Angebot, nicht hier als Marktpreis. Rechnen Sie Hosting, Lizenzen und die vereinbarte Pflegezeit zusammen. Zum Vergleich: Bei uns kostet optionale Betreuung und Hosting 39 Euro netto im Monat. Darin stecken Hosting, ein Technik-Check und eine kleine Inhaltsänderung. Domain und E-Mail bleiben bei Ihnen."
+    answer: "Das steht in Ihrem Angebot, nicht hier als Marktpreis. Rechnen Sie Hosting, Lizenzen und die vereinbarte Pflegezeit zusammen. Zum Vergleich: Bei uns kostet optionale Betreuung und Hosting 39 Euro netto im Monat. Darin stecken Hosting, ein Technik-Check und laufende Inhaltsänderungen, die wir für Sie machen. Domain und E-Mail bleiben bei Ihnen."
   - question: "Was bedeuten WordPress Wartung Kosten im Alltag?"
     answer: "Neben Hosting und Domain oft Premium-Plugins oder Themes, Updates und jemanden, der prüft, ob nach dem Update noch alles läuft. Fehlt ein Vertrag, zahlen Sie mit eigener Zeit. Die Beträge unterscheiden sich stark. Entscheidend ist die Rechnung über zwölf Monate, nicht nur der Bau."
   - question: "Was ist ein WordPress-Pflegevertrag?"
@@ -28,7 +28,7 @@ Einen festen Marktpreis nennen wir hier nicht. Der monatliche Betrag steht in Ih
 2. Was kostet extra: Premium-Plugins, Notfälle, Umbauten?
 3. Wie viele Stunden oder Einsätze sind im Monat vorgesehen?
 
-Zum Vergleich unser eigenes Angebot: Optionale [Betreuung und Hosting](/preise/) kostet **39 € netto pro Monat**. Darin stecken Hosting, ein monatlicher Technik-Check, Hilfe per E-Mail und eine kleine Inhaltsänderung. Domain und E-Mail bleiben bei Ihnen. Monatlich kündbar. Das ist kein WordPress-Wartungsvertrag, sondern die laufende Betreuung einer Website ohne Plugin-Zoo. Ausführlicher steht das unter [Betreuung und Hosting](/ratgeber/betreuung-und-hosting/).
+Zum Vergleich unser eigenes Angebot: Optionale [Betreuung und Hosting](/preise/) kostet **39 € netto pro Monat**. Darin stecken Hosting, ein monatlicher Technik-Check und laufende Inhaltsänderungen, die wir für Sie machen. Domain und E-Mail bleiben bei Ihnen. Monatlich kündbar. Das ist kein WordPress-Wartungsvertrag, sondern die laufende Betreuung einer Website ohne Plugin-Zoo. Ausführlicher steht das unter [Betreuung und Hosting](/ratgeber/betreuung-und-hosting/).
 
 ## WordPress Wartung Kosten: Was wirklich anfällt
 
@@ -74,7 +74,7 @@ Die Summe ist Ihre echte monatliche Wartung. Mal zwölf ergibt das Jahresbild.
 | Website bauen | laut Angebot Ihrer Agentur oder Ihres Freelancers | Start 990 € netto, Individuell 1.490 € netto |
 | Laufende Betreuung / Hosting | Hosting + Lizenzen + Pflegevertrag (Summe aus der Rechnung oben) | optional 39 € netto pro Monat |
 | Domain und E-Mail | meist separat | bleiben bei Ihnen, nicht im Monatspreis |
-| Inhaltsänderungen im Alltag | oft Agentur-Mail oder Backend | per Chat, plus eine kleine Änderung im Monat bei Betreuung |
+| Inhaltsänderungen im Alltag | oft Agentur-Mail oder Backend | per Chat selbst, oder wir bei gebuchter Betreuung |
 
 Stand der uixandy-Preise: Seite [Preise](/preise/), 30. November 2026. WordPress-Spalte: keine erfundenen Marktpreise, nur die Methode mit Ihren Belegen.
 
@@ -93,7 +93,7 @@ Gerade Punkt 4 frisst bei vielen Betrieben Nerven: Für eine Zeile Text braucht 
 
 Für klassische Firmen-Websites ohne Online-Shop gibt es einen anderen Weg: eine schnelle Website ohne Datenbank und ohne Plugin-Zoo. Inhalte liegen in klaren Dateien. Änderungen speichern Sie als Version. Und statt Backend schreiben Sie Ihrer KI, was sich ändern soll.
 
-Hosting für so eine Website kann sehr günstig starten. Domain und E-Mail bleiben separat. Die laufende Pflege entfällt weitgehend, weil es kaum etwas zu aktualisieren gibt. Wer die ruhige Variante will, nimmt die 39 € netto im Monat für Betreuung und Hosting. Wer selbst hostet, lässt die Website in seinem eigenen Konto laufen.
+Hosting für so eine Website kann sehr günstig starten. Domain und E-Mail bleiben separat. Plugin-Updates entfallen. Wer die ruhige Variante will, nimmt die 39 € netto im Monat für Betreuung und Hosting: Wir hosten und übernehmen laufende Inhaltsänderungen. Wer selbst hostet, lässt die Website in seinem eigenen Konto laufen und ändert per Chat.
 
 ## Für wen WordPress trotzdem passt
 
@@ -105,7 +105,7 @@ Für einen Salon, eine Praxis, eine Beratung oder ein Handwerksunternehmen mit 5
 
 ### Was kostet ein WordPress-Wartungsvertrag im Monat?
 
-Das steht in Ihrem Angebot. Addieren Sie Hosting, Lizenzen und die vereinbarte Pflege. Unser Vergleichswert: 39 € netto im Monat für Betreuung und Hosting ohne WordPress-Plugin-Pflege.
+Das steht in Ihrem Angebot. Addieren Sie Hosting, Lizenzen und die vereinbarte Pflege. Unser Vergleichswert: 39 € netto im Monat für Betreuung und Hosting ohne WordPress-Plugin-Pflege, dafür mit laufenden Inhaltsänderungen von uns.
 
 ### Was bedeuten WordPress Wartung Kosten?
 

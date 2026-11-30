@@ -3,8 +3,9 @@
 Cloudflare Worker behind the Website-Check. Step 1 sends the visitor's URL, the Worker returns a quick, public-data-only read of the site:
 
 - CMS (WordPress, Wix, Jimdo, Squarespace, Webflow, Shopify, IONOS, TYPO3, Joomla, STRATO)
-- Page count from the sitemap (prefers WordPress `page-sitemap`; ignores posts/authors/categories), otherwise internal links on the homepage
-- Features: blog, jobs, termine, shop, login, sprachen (shop needs cart/checkout signals, not leftover WooCommerce CSS)
+- Page count from nav/header/footer links, cross-checked against the page sitemap. Sitemap-only URLs (drafts, plugin leftovers) are reported as orphans / uncertain, not as live pages
+- Features: blog, jobs, termine, shop, login, sprachen (shop needs cart/checkout / add-to-cart signals, not leftover WooCommerce or Avada `product_type_` CSS)
+- Page sitemaps: recognizes WordPress core `wp-sitemap-posts-page-*.xml` (not confused with post/user sitemaps)
 - Load-time score: Google PageSpeed when a `PSI_KEY` secret is set, otherwise a reliable estimate from our own fetch timing
 
 Results are cached per hostname for 24 hours.
@@ -29,4 +30,4 @@ npx wrangler deploy worker.js --name uixandy-analyzer --compatibility-date 2026-
 
 ## PageSpeed key (optional)
 
-Without a key the Worker scores from fetch timing only (`speed.source: "fetch"`) and does not call Google. For Lighthouse scores, create a free PageSpeed Insights API key and set Worker secret `PSI_KEY`. Cache is `v5`; incomplete (null speed) results are not cached. `?fresh=1` or `Cache-Control: no-cache` bypasses cache.
+Without a key the Worker scores from fetch timing only (`speed.source: "fetch"`) and does not call Google. For Lighthouse scores, create a free PageSpeed Insights API key and set Worker secret `PSI_KEY`. Cache is `v7`; incomplete (null speed) results are not cached. `?fresh=1` or `Cache-Control: no-cache` bypasses cache.

@@ -63,7 +63,7 @@ Was andere verlangen, schwankt stark. Vergleichen Sie ein Angebot über drei Jah
 - **Individuell, 1.490 €:** mehr Seiten oder genau eine Zusatzfunktion, zum Beispiel ein Blog, Stellen oder eine weitere Sprache. Meist 3 bis 5 Wochen nach Erhalt der Inhalte.
 - Ab zwei Zusatzfunktionen oder bei unklarem Umfang sprechen wir erst. Einen Online-Shop bauen wir nicht. Dafür passt oft ein Shopsystem wie Shopify.
 
-Optional gibt es Betreuung und Hosting für 39 € netto im Monat. Darin sind das Hosting, ein monatlicher Technik-Check, Hilfe per E-Mail und eine kleine Änderung, die wir für Sie erledigen. Monatlich kündbar. Sie können die Website auch selbst hosten. Domain und E-Mail bleiben bei Ihnen.
+Optional gibt es Betreuung und Hosting für 39 € netto im Monat. Darin sind das Hosting, ein monatlicher Technik-Check und laufende Inhaltsänderungen, die wir für Sie erledigen. Monatlich kündbar. Sie können die Website auch selbst hosten. Domain und E-Mail bleiben bei Ihnen.
 
 Die aktuellen Pakete stehen auf der Seite [Preise](/preise/). Wenn sich ein Betrag ändert, gilt diese Seite, nicht dieser Beitrag.
 

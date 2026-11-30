@@ -41,13 +41,13 @@
       { "value": "1-3-monate", "label": "In 1 bis 3 Monaten" },
       { "value": "spaeter", "label": "Später, ich informiere mich" }
     ],
-    "contactLabel": "Fast geschafft. Wohin dürfen wir Ihr Ergebnis schicken?",
+    "contactLabel": "Unsicher oder Fragen zum Ergebnis? Schreiben Sie uns kurz.",
     "nameLabel": "Ihr Name",
     "emailLabel": "E-Mail",
     "companyLabel": "Firma (optional)",
     "messageLabel": "Noch etwas, das wir wissen sollten? (optional)",
     "consentText": "Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage gespeichert werden.",
-    "submitLabel": "Ergebnis anzeigen",
+    "submitLabel": "Kurzrückmeldung schicken",
     "sendingLabel": "Wird gesendet …",
     "errorText": "Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie uns direkt an info@uixandy.com."
   },
@@ -60,15 +60,20 @@
     "working": "Wird geprüft …",
     "waitingNote": "Das kann 10 bis 30 Sekunden dauern. Bitte kurz warten, es hängt nicht.",
     "noSystem": "Kein bekanntes System erkannt",
-    "pagesSitemap": "Etwa {n} Seiten",
-    "pagesLinks": "Mindestens {n} verlinkte Seiten",
+    "pagesSitemap": "Etwa {n} Seiten (Menü und Sitemap)",
+    "pagesLinks": "Etwa {n} Seiten im Menü",
     "pagesUnknown": "Nicht automatisch zählbar",
+    "pagesOrphan": "Plus {n} nur in der Sitemap, vermutlich Altlasten. Bitte in der nächsten Frage prüfen.",
     "noFeatures": "Keine besonderen Funktionen gefunden",
     "speedScore": "{n} von 100 Punkten",
     "speedUnknown": "Konnte gerade nicht gemessen werden",
     "unreachable": "Wir konnten die Website gerade nicht erreichen. Kein Problem, wir schauen sie uns persönlich an.",
     "disclaimer": "Vorläufige Einschätzung. Wir prüfen jedes Projekt persönlich innerhalb von 48 Stunden. Passt es nicht (z. B. Shop), gibt es die Anzahlung zurück. Plus 7 Tage Geld zurück.",
     "prefilledNote": "Aus der Analyse vorausgewählt. Kurz prüfen und ggf. anpassen.",
+    "uncertainHeading": "Bitte kurz bestätigen",
+    "uncertainPages": "Im Menü und in der Fußzeile sehen wir etwa {live} Seiten. In der Sitemap stehen {sitemap} Einträge ({orphan} davon ohne Link im Menü, oft Entwürfe oder Reste). Wir rechnen mit den verlinkten Seiten. Stimmt das ungefähr?",
+    "uncertainConfirm": "Ja, passt so",
+    "uncertainAdjust": "Ich passe es gleich an",
     "otherUrl": "Andere Adresse eingeben"
   },
   "results": {
@@ -93,6 +98,7 @@
     "depositLabel": "Anzahlung zahlen und starten",
     "callLabel": "30 Min. Gespräch buchen",
     "refundNote": "Wir prüfen Ihre Angaben innerhalb von 48 Stunden. Passt das Projekt nicht (auch wenn der Check etwas übersehen hat, z. B. einen Shop), lehnen wir ab und erstatten die Anzahlung vollständig. Zusätzlich: Innerhalb von 7 Tagen nach Zahlung erstatten wir die Anzahlung ohne Angabe von Gründen.",
-    "sentNote": "Ihre Angaben sind bei uns angekommen. Wir prüfen innerhalb von 48 Stunden persönlich und melden uns."
+    "sentNote": "Ihre Nachricht ist bei uns angekommen. Wir prüfen innerhalb von 48 Stunden persönlich und melden uns.",
+    "quoteHeading": "Oder per E-Mail melden"
   }
 }

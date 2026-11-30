@@ -32,11 +32,11 @@ const FEATURES = [
   { id: "blog", url: /\/(blog|ratgeber|news|aktuelles|magazin|beitraege|artikel)(\/|$)/i, html: /<article[\s>]/i },
   { id: "jobs", url: /\/(karriere|jobs?|stellen(angebote)?|ausbildung)(\/|$)/i },
   { id: "termine", html: /calendly\.com|etermin\.net|doctolib|treatwell|shore\.com|timify|termin(e)?\s*(online\s*)?buchen/i },
-  // Need a real shop signal. Bare "woocommerce" in theme CSS is a common false positive.
+  // Need a real shop signal. Theme CSS often mentions product_type_ / woocommerce in :not() rules (Avada etc.).
   {
     id: "shop",
     url: /\/(shop|store|warenkorb|cart|checkout)(\/|$)/i,
-    html: /cdn\.shopify\.com|add-to-cart|in den warenkorb|woocommerce-cart|wc-block-cart|product_type_|data-product_id/i,
+    html: /cdn\.shopify\.com|add-to-cart|in den warenkorb|woocommerce-cart|wc-block-cart|data-product_id|name=["']add-to-cart["']/i,
   },
   { id: "login", url: /\/(login|mitglieder|member|konto|account)(\/|$)/i },
 ];
@@ -91,10 +91,14 @@ const locs = (xml) => Array.from(xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi), 
 
 const isPage = (u) => !/\.(jpe?g|png|gif|webp|svg|pdf|zip|mp4|xml)(\?|$)/i.test(u);
 
-/** Prefer WP page sitemaps. Posts/authors/categories inflate "Seiten" and are not package pages. */
-const isPageSitemap = (u) => /page[-_]?sitemap|wp-sitemap-pages|pages[-_]?sitemap/i.test(u);
-const isNoiseSitemap = (u) =>
-  /(image|video|attachment|author|tag|category|kategorie|post[-_]?sitemap|wp-sitemap-posts|news[-_]?sitemap)/i.test(u);
+/** Prefer WP page sitemaps. Posts/authors/categories inflate "Seiten" and are not package pages.
+ *  Core WP names page sitemaps `wp-sitemap-posts-page-N.xml` (posts-page, not posts-post). */
+const isPageSitemap = (u) =>
+  /page[-_]?sitemap|wp-sitemap-pages|pages[-_]?sitemap|wp-sitemap-posts-page/i.test(u);
+const isNoiseSitemap = (u) => {
+  if (isPageSitemap(u)) return false;
+  return /(image|video|attachment|author|users?|tag|category|kategorie|post[-_]?sitemap|wp-sitemap-posts-post|wp-sitemap-posts(?!-page)|news[-_]?sitemap)/i.test(u);
+};
 
 const sitemapUrls = async (origin) => {
   const robots = await get(new URL("/robots.txt", origin), 5000);
@@ -125,6 +129,108 @@ const linkUrls = (html, origin) =>
       return null;
     }
   }).filter(Boolean);
+
+/** Prefer links that visitors actually see: nav, header, footer. Full-page links are a fallback. */
+const structuralHtml = (html) => {
+  const chunks = [];
+  for (const re of [
+    /<nav\b[^>]*>[\s\S]*?<\/nav>/gi,
+    /<header\b[^>]*>[\s\S]*?<\/header>/gi,
+    /<footer\b[^>]*>[\s\S]*?<\/footer>/gi,
+    /<(?:div|ul|aside)\b[^>]*(?:role=["']navigation["']|class=["'][^"']*\b(?:nav|menu|footer|site-header|main-nav|primary-menu)\b[^"']*["'])[^>]*>[\s\S]*?<\/(?:div|ul|aside)>/gi,
+  ]) {
+    chunks.push(...Array.from(html.matchAll(re), (m) => m[0]));
+  }
+  return chunks.length ? chunks.join("\n") : html;
+};
+
+const normPath = (p) => {
+  if (!p) return null;
+  let path = String(p).split("?")[0].split("#")[0];
+  if (!path.startsWith("/")) return null;
+  if (/\.(jpe?g|png|gif|webp|svg|pdf|zip|mp4|xml|css|js)(\?|$)/i.test(path)) return null;
+  if (/^\/(wp-admin|wp-login|wp-json|feed|comments\/feed|cart|checkout|warenkorb|my-account)(\/|$)/i.test(path)) return null;
+  path = path.replace(/\/+$/, "") || "/";
+  return path;
+};
+
+const uniquePaths = (paths) => [...new Set(paths.map(normPath).filter(Boolean))];
+
+/**
+ * Live pages = paths reachable from nav/header/footer.
+ * Sitemap entries not linked there are treated as likely leftovers (drafts, plugin pages).
+ */
+const estimatePages = (sitemapUrlsList, html, origin) => {
+  const sitemapPaths = uniquePaths(
+    sitemapUrlsList.map((u) => {
+      try {
+        return new URL(u).pathname;
+      } catch {
+        return u;
+      }
+    }),
+  );
+  const navPaths = uniquePaths(linkUrls(structuralHtml(html), origin));
+  const allLinkPaths = uniquePaths(linkUrls(html, origin));
+  const navSet = new Set(navPaths);
+  const sitemapSet = new Set(sitemapPaths);
+
+  // Prefer structural nav. If the theme has almost no semantic nav, fall back to homepage links.
+  const linked = navPaths.length >= 2 ? navPaths : allLinkPaths;
+  const linkedSet = new Set(linked);
+
+  let live;
+  let pagesSource;
+  if (sitemapPaths.length && linked.length) {
+    const overlap = linked.filter((p) => sitemapSet.has(p) || p === "/");
+    // Nav wins for "needed" pages. Keep overlap when sitemap exists, else whole nav.
+    live = overlap.length >= 2 ? [...new Set(["/", ...overlap.filter((p) => p !== "/")])] : linked;
+    // Always count home once.
+    if (!live.includes("/")) live = ["/", ...live];
+    live = [...new Set(live)];
+    pagesSource = "nav-sitemap";
+  } else if (linked.length) {
+    live = linked.includes("/") ? linked : ["/", ...linked];
+    pagesSource = navPaths.length >= 2 ? "nav" : "links";
+  } else if (sitemapPaths.length) {
+    live = sitemapPaths;
+    pagesSource = "sitemap";
+  } else {
+    live = ["/"];
+    pagesSource = "unknown";
+  }
+
+  const orphans = sitemapPaths.filter((p) => p !== "/" && !linkedSet.has(p));
+  const uncertain = [];
+  if (orphans.length >= 2 && sitemapPaths.length > live.length) {
+    uncertain.push({
+      kind: "pages-orphan",
+      count: orphans.length,
+      sitemap: sitemapPaths.length,
+      live: live.length,
+    });
+  }
+  // Large gap without clear orphans (e.g. mega-footer vs tiny sitemap) also needs a check.
+  if (!uncertain.length && sitemapPaths.length && Math.abs(sitemapPaths.length - live.length) >= 5) {
+    uncertain.push({
+      kind: "pages-mismatch",
+      count: Math.abs(sitemapPaths.length - live.length),
+      sitemap: sitemapPaths.length,
+      live: live.length,
+    });
+  }
+
+  return {
+    pages: live.length,
+    pagesSource,
+    linkedPages: linked.filter((p) => p !== "/").length,
+    sitemapPages: sitemapPaths.length || null,
+    orphanPages: orphans.length,
+    uncertain,
+    // Used for feature URL checks: live + sitemap (features may live off-nav).
+    pathsForFeatures: [...new Set([...live, ...sitemapPaths, ...allLinkPaths])],
+  };
+};
 
 /** Always-available estimate from our own fetch (Google PSI often fails without a key). */
 const speedFromTiming = (timing) => {
@@ -180,8 +286,8 @@ const analyze = async (origin, env) => {
   const finalOrigin = new URL(home.url);
   const html = home.text;
   const sitemap = await sitemapUrls(new URL(`${finalOrigin.protocol}//${finalOrigin.hostname}/`));
-  const links = linkUrls(html, finalOrigin);
-  const paths = [...new Set([...sitemap.map((u) => { try { return new URL(u).pathname; } catch { return u; } }), ...links])];
+  const pageEst = estimatePages(sitemap, html, finalOrigin);
+  const paths = pageEst.pathsForFeatures;
 
   const cms = CMS.find((c) => c.test.test(html));
   const hreflangs = new Set(Array.from(html.matchAll(/hreflang=["']([a-z]{2})/gi), (m) => m[1].toLowerCase()));
@@ -191,17 +297,17 @@ const analyze = async (origin, env) => {
   const features = FEATURES.filter((f) => (f.url && paths.some((p) => f.url.test(p))) || (f.html && f.id !== "blog" && f.html.test(html))).map((f) => f.id);
   if (languages > 1) features.push("sprachen");
 
-  const pageCount = sitemap.length ? sitemap.length : null;
-  const navCount = new Set(links.filter((p) => p !== "/" && !/\.(jpe?g|png|pdf|webp|svg)$/i.test(p)).map((p) => p.replace(/\/$/, ""))).size;
-
   return {
     reachable: true,
     host: finalOrigin.hostname,
     https: finalOrigin.protocol === "https:",
     cms: cms ? { id: cms.id, label: cms.label } : null,
-    pages: pageCount,
-    pagesSource: pageCount ? "sitemap" : "links",
-    linkedPages: navCount,
+    pages: pageEst.pages,
+    pagesSource: pageEst.pagesSource,
+    linkedPages: pageEst.linkedPages,
+    sitemapPages: pageEst.sitemapPages,
+    orphanPages: pageEst.orphanPages,
+    uncertain: pageEst.uncertain,
     languages,
     features,
     speed,
@@ -220,7 +326,7 @@ export default {
     if (!target) return json({ error: "url" }, 400, origin);
 
     const bypass = request.headers.get("cache-control")?.includes("no-cache") || new URL(request.url).searchParams.has("fresh");
-    const cacheKey = new Request(`https://analyzer.cache/v5/${target.hostname}`);
+    const cacheKey = new Request(`https://analyzer.cache/v7/${target.hostname}`);
     const cache = caches.default;
     if (!bypass) {
       const hit = await cache.match(cacheKey);

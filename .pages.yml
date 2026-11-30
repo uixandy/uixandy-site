@@ -594,7 +594,7 @@ content:
                 fields:
                   - { name: value, label: Interner Wert (nicht ändern), type: string }
                   - { name: label, label: Text, type: string }
-              - { name: contactLabel, label: Überschrift Kontaktdaten, type: string }
+              - { name: contactLabel, label: Überschrift optionale Rückmeldung (nach dem Ergebnis), type: string }
               - { name: moreLabel, label: Aufklapper für Firma und Nachricht, type: string }
               - { name: nameLabel, label: Feld Name, type: string }
               - { name: emailLabel, label: Feld E-Mail, type: string }
@@ -617,15 +617,20 @@ content:
               - { name: working, label: Text während der Prüfung, type: string }
               - { name: waitingNote, label: Hinweis Wartezeit (damit es nicht hängt wirkt), type: string }
               - { name: noSystem, label: Kein System erkannt, type: string }
-              - { name: pagesSitemap, label: Seitenzahl aus Sitemap, type: string }
-              - { name: pagesLinks, label: Seitenzahl aus Links, type: string }
+              - { name: pagesSitemap, label: Seitenzahl aus Menü und Sitemap, type: string }
+              - { name: pagesLinks, label: Seitenzahl nur aus Menü, type: string }
               - { name: pagesUnknown, label: Seitenzahl unbekannt, type: string }
+              - { name: pagesOrphan, label: Hinweis Sitemap-Altlasten unter der Seitenzahl, type: string }
               - { name: noFeatures, label: Keine Funktionen gefunden, type: string }
               - { name: speedScore, label: Ladezeit-Ergebnis, type: string }
               - { name: speedUnknown, label: Ladezeit nicht messbar, type: string }
               - { name: unreachable, label: Website nicht erreichbar, type: text }
               - { name: disclaimer, label: Kurzer Hinweis unter der Analyse, type: text }
               - { name: prefilledNote, label: Hinweis bei vorausgewählten Antworten, type: string }
+              - { name: uncertainHeading, label: Überschrift Bestätigung unsicherer Analyse, type: string }
+              - { name: uncertainPages, label: Text Bestätigung Seitenzahl ({live}, {sitemap}, {orphan}), type: text }
+              - { name: uncertainConfirm, label: Button Bestätigung passt, type: string }
+              - { name: uncertainAdjust, label: Button Bestätigung anpassen, type: string }
               - { name: otherUrl, label: Link andere Adresse, type: string }
           - name: results
             label: Ergebnis-Texte
@@ -661,6 +666,7 @@ content:
               - { name: callLabel, label: Button Gespräch, type: string }
               - { name: refundNote, label: Hinweis Rückerstattung, type: text }
               - { name: sentNote, label: Bestätigung nach dem Absenden, type: string }
+              - { name: quoteHeading, label: Überschrift optionales Kontaktformular im Ergebnis, type: string }
 
           - name: seoTitle
             label: Seitentitel (Google)
