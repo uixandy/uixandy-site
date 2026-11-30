@@ -5,7 +5,7 @@ import CtaBand from "../../components/CtaBand.astro";
 import site from "../../data/site.json";
 import page from "../../data/pages/ratgeber.json";
 import { getPublishedRatgeber, formatDate, ratgeberHref, type RatgeberEntry } from "../../lib/ratgeber";
-import { articleJsonLd, breadcrumbJsonLd } from "../../lib/jsonld";
+import { articleJsonLd, breadcrumbJsonLd, faqJsonLd } from "../../lib/jsonld";
 import { absoluteUrl } from "../../lib/seo";
 
 export async function getStaticPaths() {
@@ -19,27 +19,29 @@ const { data } = post;
 const url = absoluteUrl(ratgeberHref(post));
 const title = data.seoTitle || `${data.title} | uixandy Ratgeber`;
 const description = data.seoDescription || data.description;
+const jsonLd = [
+  articleJsonLd({
+    title: data.title,
+    description,
+    url,
+    datePublished: data.pubDate,
+    dateModified: data.updatedDate,
+    image: data.ogImage,
+  }),
+  breadcrumbJsonLd([
+    { name: "Start", url: absoluteUrl("/") },
+    { name: "Ratgeber", url: absoluteUrl("/ratgeber/") },
+    { name: data.title, url },
+  ]),
+  ...(data.faq?.length ? [faqJsonLd(data.faq)] : []),
+];
 ---
 
 <BaseLayout
   title={title}
   description={description}
   ogImage={data.ogImage}
-  jsonLd={[
-    articleJsonLd({
-      title: data.title,
-      description,
-      url,
-      datePublished: data.pubDate,
-      dateModified: data.updatedDate,
-      image: data.ogImage,
-    }),
-    breadcrumbJsonLd([
-      { name: "Start", url: absoluteUrl("/") },
-      { name: "Ratgeber", url: absoluteUrl("/ratgeber/") },
-      { name: data.title, url },
-    ]),
-  ]}
+  jsonLd={jsonLd}
 >
   <article class="article">
     <header class="article__head container--narrow">
