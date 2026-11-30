@@ -9,7 +9,7 @@ Astro + Pages CMS. Websites that small businesses maintain by chatting with thei
 ## Pages
 
 `/`, `/so-funktionierts/`, `/preise/`, `/website-check/`, `/beispiele/`, `/ueber-mich/`, `/wordpress-alternative/`, `/ratgeber/` (+ articles), `/impressum/`, `/datenschutz/`, `/agb/`.
-Old Webflow URLs redirect (`/leistungen`, `/meine-methode`, `/kontakt`, `/uber-mich`).
+Old Webflow URLs use Vercel 301s in `vercel.json` (`/leistungen/`, `/meine-methode/`, `/kontakt/`, `/uber-mich/`, plus `.html` and `/en/`/`/de/` leftovers).
 
 ## Placeholders before launch
 

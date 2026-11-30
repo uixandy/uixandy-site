@@ -4,5 +4,42 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "trailingSlash": true,
-  "regions": ["fra1"]
+  "regions": ["fra1"],
+  "redirects": [
+    { "source": "/uber-mich", "destination": "/ueber-mich/", "permanent": true },
+    { "source": "/uber-mich/", "destination": "/ueber-mich/", "permanent": true },
+    { "source": "/leistungen", "destination": "/preise/", "permanent": true },
+    { "source": "/leistungen/", "destination": "/preise/", "permanent": true },
+    { "source": "/meine-methode", "destination": "/so-funktionierts/", "permanent": true },
+    { "source": "/meine-methode/", "destination": "/so-funktionierts/", "permanent": true },
+    { "source": "/kontakt", "destination": "/website-check/", "permanent": true },
+    { "source": "/kontakt/", "destination": "/website-check/", "permanent": true },
+    { "source": "/uber-mich.html", "destination": "/ueber-mich/", "permanent": true },
+    { "source": "/impressum.html", "destination": "/impressum/", "permanent": true },
+    { "source": "/datenschutz.html", "destination": "/datenschutz/", "permanent": true },
+    { "source": "/en", "destination": "/", "permanent": true },
+    { "source": "/en/", "destination": "/", "permanent": true },
+    { "source": "/de", "destination": "/", "permanent": true },
+    { "source": "/de/", "destination": "/", "permanent": true },
+    {
+      "source": "/en/freelance-web-designer-for-wordpress",
+      "destination": "/wordpress-alternative/",
+      "permanent": true
+    },
+    {
+      "source": "/en/freelance-web-designer-for-wordpress/",
+      "destination": "/wordpress-alternative/",
+      "permanent": true
+    },
+    {
+      "source": "/websites-fuer-unternehmen-strategisch-integriert-meine-methode",
+      "destination": "/so-funktionierts/",
+      "permanent": true
+    },
+    {
+      "source": "/websites-fuer-unternehmen-strategisch-integriert-meine-methode/",
+      "destination": "/so-funktionierts/",
+      "permanent": true
+    }
+  ]
 }
