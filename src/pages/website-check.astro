@@ -539,10 +539,10 @@ const TOTAL = 4;
       try {
         const ctrl = new AbortController();
         const timer = window.setTimeout(() => ctrl.abort(), 35000);
+        // cache: "no-store" only. Do not send Cache-Control (triggers CORS preflight).
         const res = await fetch(`${analyzerUrl}?url=${encodeURIComponent(raw)}`, {
           signal: ctrl.signal,
           cache: "no-store",
-          headers: { "Cache-Control": "no-cache" },
         });
         window.clearTimeout(timer);
         if (res.ok) data = await res.json();

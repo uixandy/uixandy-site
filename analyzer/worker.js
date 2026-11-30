@@ -320,7 +320,15 @@ export default {
   async fetch(request, env, ctx) {
     const origin = request.headers.get("origin");
     if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: { ...cors(origin), "access-control-allow-methods": "GET", "access-control-max-age": "86400" } });
+      return new Response(null, {
+        status: 204,
+        headers: {
+          ...cors(origin),
+          "access-control-allow-methods": "GET, OPTIONS",
+          "access-control-allow-headers": "Cache-Control",
+          "access-control-max-age": "86400",
+        },
+      });
     }
     if (request.method !== "GET") return json({ error: "method" }, 405, origin);
 
