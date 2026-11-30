@@ -30,4 +30,4 @@ npx wrangler deploy worker.js --name uixandy-analyzer --compatibility-date 2026-
 
 ## PageSpeed key (optional)
 
-Without a key the Worker scores from fetch timing only (`speed.source: "fetch"`) and does not call Google. For Lighthouse scores, create a free PageSpeed Insights API key and set Worker secret `PSI_KEY`. Cache is `v7`; incomplete (null speed) results are not cached. `?fresh=1` or `Cache-Control: no-cache` bypasses cache.
+Without a key the Worker scores from fetch timing only (`speed.source: "fetch"`) and does not call Google. For Lighthouse scores, create a free PageSpeed Insights API key and set Worker secret `PSI_KEY`. Worker cache is `v8` (not browser-cached; responses use `private, no-store`). Incomplete (null speed) results are not cached. `?fresh=1` or `Cache-Control: no-cache` bypasses the Worker cache.

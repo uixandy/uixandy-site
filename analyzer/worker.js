@@ -13,6 +13,7 @@ const ALLOWED_ORIGINS = [
 const ALLOWED_ORIGIN_PATTERN = /^https:\/\/uixandy-site[a-z0-9-]*\.vercel\.app$/;
 
 const UA = "Mozilla/5.0 (compatible; uixandy-website-check/1.0; +https://www.uixandy.com/website-check/)";
+/** Worker caches.default TTL. Browser must not keep stale analyses (see Cache-Control below). */
 const CACHE_SECONDS = 60 * 60 * 24;
 
 const CMS = [
@@ -46,7 +47,8 @@ const json = (data, status, origin) =>
     status,
     headers: {
       "content-type": "application/json; charset=utf-8",
-      "cache-control": `public, max-age=${status === 200 ? CACHE_SECONDS : 60}`,
+      // Keep worker caches.default; do not let browsers cache API JSON for a day.
+      "cache-control": status === 200 ? "private, no-store" : "private, max-age=60",
       ...cors(origin),
     },
   });
@@ -326,7 +328,7 @@ export default {
     if (!target) return json({ error: "url" }, 400, origin);
 
     const bypass = request.headers.get("cache-control")?.includes("no-cache") || new URL(request.url).searchParams.has("fresh");
-    const cacheKey = new Request(`https://analyzer.cache/v7/${target.hostname}`);
+    const cacheKey = new Request(`https://analyzer.cache/v8/${target.hostname}`);
     const cache = caches.default;
     if (!bypass) {
       const hit = await cache.match(cacheKey);
