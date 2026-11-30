@@ -59,7 +59,7 @@ Eine schnelle Seite hilft den Menschen, die sie auf dem Handy öffnen. Google be
 
 Was andere verlangen, schwankt stark. Vergleichen Sie ein Angebot über drei Jahre, nicht nur die erste Rechnung. Bei uns sind zwei Preise fest, jeweils netto zuzüglich 19 % Mehrwertsteuer:
 
-- **Start, 990 €:** bis zu 6 Seiten und ein Kontaktformular. Meist 2 bis 3 Wochen, nachdem Ihre Inhalte da sind.
+- **Start, 990 €:** bis zu 10 Seiten und ein Kontaktformular. Meist 2 bis 3 Wochen, nachdem Ihre Inhalte da sind.
 - **Individuell, 1.490 €:** mehr Seiten oder genau eine Zusatzfunktion, zum Beispiel ein Blog, Stellen oder eine weitere Sprache. Meist 3 bis 5 Wochen nach Erhalt der Inhalte.
 - Ab zwei Zusatzfunktionen oder bei unklarem Umfang sprechen wir erst. Einen Online-Shop bauen wir nicht. Dafür passt oft ein Shopsystem wie Shopify.
 

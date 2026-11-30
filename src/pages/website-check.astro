@@ -356,14 +356,14 @@ const TOTAL = 4;
   /** Extras that count toward Individuell / Gespräch. Shop is decline, not an extra. */
   const EXTRAS = ["blog", "jobs", "sprachen", "termine", "rechner", "formulare", "login"];
 
-  // 2+ extras → Gespräch (pages ignored). Else more pages and/or exactly 1 extra → Individuell.
-  // Start only: ≤6 pages and zero extras. Shop = decline. Unklar = Gespräch.
+  // 2+ extras → Gespräch (pages ignored). Else 11+ pages and/or exactly 1 extra → Individuell.
+  // Start only: ≤10 pages and zero extras. Shop = decline. Unklar = Gespräch.
   const recommend = (pages: string, features: string[]): Outcome => {
     if (features.includes("shop")) return "shop";
     const extras = features.filter((f) => EXTRAS.includes(f));
     if (extras.length >= 2) return "gespraech";
     if (pages === "unklar") return "gespraech";
-    if (extras.length === 1 || pages === "7-15" || pages === "ueber-15") return "individuell";
+    if (extras.length === 1 || pages === "ab-11") return "individuell";
     return "start";
   };
 
@@ -479,7 +479,7 @@ const TOTAL = 4;
 
     const prefill = (data: any) => {
       const pages = typeof data.pages === "number" ? data.pages : typeof data.linkedPages === "number" ? data.linkedPages : null;
-      const bucket = pages === null ? "" : pages <= 6 ? "bis-6" : pages <= 15 ? "7-15" : "ueber-15";
+      const bucket = pages === null ? "" : pages <= 10 ? "bis-10" : "ab-11";
       if (bucket) {
         const radio = form.querySelector<HTMLInputElement>(`input[name="seiten"][value="${bucket}"]`);
         if (radio) radio.checked = true;

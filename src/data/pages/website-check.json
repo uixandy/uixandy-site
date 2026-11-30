@@ -18,9 +18,8 @@
     "moreLabel": "Firma oder Nachricht hinzufügen (optional)",
     "pagesLabel": "Wie viele Seiten soll die neue Website ungefähr haben?",
     "pagesOptions": [
-      { "value": "bis-6", "label": "Bis zu 6 Seiten" },
-      { "value": "7-15", "label": "7 bis 15 Seiten" },
-      { "value": "ueber-15", "label": "Mehr als 15 Seiten" },
+      { "value": "bis-10", "label": "Bis zu 10 Seiten" },
+      { "value": "ab-11", "label": "11 oder mehr Seiten" },
       { "value": "unklar", "label": "Weiß ich noch nicht" }
     ],
     "featuresLabel": "Was soll Ihre Website können?",
@@ -79,11 +78,11 @@
   "results": {
     "start": {
       "title": "Ihr Paket: Start",
-      "text": "Bis zu 6 Seiten und ein Kontaktformular, ohne Extra-Funktionen. Das ist unser Paket Start für 990 €. Zahlen Sie die Hälfte an und wir legen los, oder sprechen Sie erst 30 Minuten mit mir."
+      "text": "Bis zu 10 Seiten und ein Kontaktformular, ohne Extra-Funktionen. Das ist unser Paket Start für 990 €. Zahlen Sie die Hälfte an und wir legen los, oder sprechen Sie erst 30 Minuten mit mir."
     },
     "individuell": {
       "title": "Ihr Paket: Individuell",
-      "text": "Mehr Seiten und/oder genau eine Zusatzfunktion. Das ist unser Paket Individuell für 1.490 €. Zahlen Sie die Hälfte an und wir legen los, oder sprechen Sie erst 30 Minuten mit mir."
+      "text": "Ab 11 Seiten und/oder genau eine Zusatzfunktion. Das ist unser Paket Individuell für 1.490 €. Zahlen Sie die Hälfte an und wir legen los, oder sprechen Sie erst 30 Minuten mit mir."
     },
     "gespraech": {
       "title": "Lassen Sie uns kurz sprechen",

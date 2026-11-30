@@ -8,11 +8,11 @@
       "price": "990 €",
       "pricePrefix": "",
       "deposit": "495 €",
-      "tagline": "Bis zu 6 Seiten und ein Kontaktformular. Fertig, schnell und von Ihnen selbst pflegbar.",
+      "tagline": "Bis zu 10 Seiten und ein Kontaktformular. Fertig, schnell und von Ihnen selbst pflegbar.",
       "featured": false,
       "delivery": "meist 2 bis 3 Wochen nach Erhalt der Inhalte",
       "features": [
-        "Bis zu 6 Seiten, z. B. Start, Leistungen, Über uns, Kontakt",
+        "Bis zu 10 Seiten, z. B. Start, Leistungen, Über uns, Kontakt",
         "Kontaktformular mit Spam-Schutz",
         "Keine Extra-Funktionen (Blog, Termine, Login usw.)",
         "Design in Ihren Farben, mit Ihrem Logo",
@@ -35,7 +35,7 @@
       "delivery": "meist 3 bis 5 Wochen nach Erhalt der Inhalte",
       "features": [
         "Alles aus Start",
-        "Mehr als 6 Seiten (auch über 15), und/oder genau eine Extra-Funktion",
+        "Ab 11 Seiten und/oder genau eine Extra-Funktion",
         "Eine Zusatzfunktion: z. B. Blog, Stellen, Sprachen, Termine, Rechner, Mehrschritt-Formular oder Login",
         "Einbindung Ihrer Tools (Newsletter, CRM, Kalender)",
         "Umzug mit Weiterleitungen, damit Google-Rankings bleiben",
