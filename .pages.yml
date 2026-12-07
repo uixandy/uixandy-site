@@ -451,6 +451,13 @@ content:
               - { name: heading, label: Überschrift, type: string }
               - { name: text, label: Text (40 bis 60 Wörter), type: text }
           - { name: compare, component: compare }
+          - name: umzugLink
+            label: Link zum Umzug-Ratgeber
+            type: object
+            fields:
+              - { name: text, label: Einleitungstext, type: text }
+              - { name: label, label: Linktext, type: string }
+              - { name: href, label: Linkziel, type: string }
           - name: fit
             label: Bereich Wann WordPress besser passt
             type: object

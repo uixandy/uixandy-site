@@ -30,6 +30,14 @@ const seo = resolveSeo(page);
       <p class="answer__label">{page.answer.heading}</p>
       <p>{page.answer.text}</p>
     </aside>
+    {
+      page.umzugLink && (
+        <p class="umzug-link" data-reveal>
+          {page.umzugLink.text}{" "}
+          <a href={page.umzugLink.href}>{page.umzugLink.label}</a>
+        </p>
+      )
+    }
   </Section>
 
   <Section id="vergleich">
@@ -73,5 +81,17 @@ const seo = resolveSeo(page);
     margin-bottom: var(--ux-space-3);
     font-family: var(--ux-font-display);
     color: var(--ux-navy);
+  }
+
+  .umzug-link {
+    margin-top: var(--ux-space-5);
+    font-size: var(--ux-text-lg);
+  }
+
+  .umzug-link a {
+    font-weight: 700;
+    color: var(--ux-teal-ink);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
   }
 </style>

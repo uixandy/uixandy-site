@@ -2,6 +2,7 @@
 import { render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CtaBand from "../../components/CtaBand.astro";
+import Faq from "../../components/Faq.astro";
 import site from "../../data/site.json";
 import page from "../../data/pages/ratgeber.json";
 import { getPublishedRatgeber, formatDate, ratgeberHref, type RatgeberEntry } from "../../lib/ratgeber";
@@ -62,6 +63,14 @@ const jsonLd = [
     <div class="prose container--narrow">
       <Content />
     </div>
+    {
+      data.faq?.length ? (
+        <section class="article__faq container--narrow" aria-labelledby="article-faq-heading">
+          <h2 id="article-faq-heading">Häufige Fragen</h2>
+          <Faq items={data.faq} />
+        </section>
+      ) : null
+    }
   </article>
 
   <CtaBand
@@ -109,5 +118,15 @@ const jsonLd = [
     margin-bottom: var(--ux-space-2);
     font-family: var(--ux-font-display);
     color: var(--ux-navy);
+  }
+
+  .article__faq {
+    margin-top: var(--ux-space-8);
+  }
+
+  .article__faq h2 {
+    margin-bottom: var(--ux-space-5);
+    font-size: var(--ux-text-2xl);
+    color: var(--ux-navy-deep);
   }
 </style>

@@ -5,6 +5,7 @@ answer: "Ein WordPress-Umzug heißt: Inhalte übernehmen, neue Website aufbauen 
 seoTitle: "WordPress-Website umziehen: Ablauf und Kosten | uixandy"
 seoDescription: "WordPress umziehen lassen: Ablauf, Festpreis ab 990 € netto inkl. Weiterleitungen, Rankings behalten. Was Sie tun und was wir übernehmen."
 pubDate: 2026-12-08
+updatedDate: 2026-12-08
 draft: false
 faq:
   - question: "Was kostet ein WordPress-Umzug bei uixandy?"
@@ -44,6 +45,18 @@ Ein sauberer Umzug hat drei Teile:
 
 Google beschreibt den Fall mit geänderten Adressen so: Richten Sie dauerhafte Weiterleitungen von alt auf neu ein, möglichst direkt, und lassen Sie sie lange genug stehen. Pauschal alles auf die Startseite zu schicken, ist die schlechtere Variante.
 
+## Was Weiterleitungen wirklich tun
+
+Eine dauerhafte Weiterleitung (HTTP 301) sagt Browsern und Google: Diese alte Adresse gibt es nicht mehr an diesem Ort. Die passende neue Seite liegt hier. Besucher, die noch den alten Link haben, landen trotzdem richtig. Google kann die Bewertung der alten Adresse auf die neue übertragen, wenn die Weiterleitung klar und dauerhaft ist.
+
+Wichtig in der Praxis:
+
+- **Seite für Seite**, wo es geht. Die alte Leistungsseite zeigt auf die neue Leistungsseite, nicht auf die Startseite.
+- **Lange genug stehen lassen.** Google rät, Weiterleitungen mindestens ein Jahr zu behalten. Wir lassen sie stehen, solange die Domain auf die neue Website zeigt.
+- **Nicht nur die Startseite.** Eine Sammel-Weiterleitung aller alten Adressen auf `/` wirkt für Nutzer und Suche schlechter als passende Ziele.
+
+Weiterleitungen ersetzen keine guten Titel und keine klaren Texte. Sie halten die Spur, während Google die neue Struktur lernt.
+
 ## Was der Umzug bei uns kostet
 
 Weiterleitungen sind immer dabei. Ein Umzug von bis zu 10 Seiten (Texte, Bilder, Weiterleitungen) ist **Start, 990 € netto**.
@@ -56,14 +69,26 @@ Weiterleitungen sind immer dabei. Ein Umzug von bis zu 10 Seiten (Texte, Bilder,
 
 Zusatzfunktion heißt zum Beispiel Blog, Stellen, weitere Sprachen, Termine, Rechner oder Login. Online-Shops machen wir bewusst nicht. Details und Anzahlung stehen auf [Preise](/preise/). Ob Start oder Individuell passt, sehen Sie im [Website-Check](/website-check/).
 
+## Was wir von Ihnen brauchen
+
+Ohne diese Dinge verzögert sich der Start. Sie müssen kein Technik-Paket schnüren. Eine kurze Liste reicht:
+
+1. **Zugang oder Export.** Login zur alten WordPress-Website, oder exportierte Texte und Bilder, wenn jemand anderes den Zugang hat.
+2. **Liste der wichtigen Seiten.** Startseite, Leistungen, Über uns, Kontakt, Impressum, Datenschutz und was sonst gefunden werden soll. Alte Adressen, soweit Sie sie kennen (aus der Browserzeile oder der Sitemap).
+3. **Logo, Farben, Schriften.** Was bleiben soll. Fehlt etwas, sagen wir das vor dem Bau.
+4. **Was sich ändern soll.** Texte, die veraltet sind, oder Seiten, die wegfallen. Lieber kurz notieren als später umbauen.
+5. **Domain und Ansprechpartner.** Wer die Domain verwaltet und wer Freigaben gibt. Domain und E-Mail bleiben bei Ihnen. Wir brauchen nur den Kontakt, der DNS oder den Hoster umstellen darf, wenn die neue Website live geht.
+
+Formulare, Öffnungszeiten und Preise aus der alten Seite übernehmen wir mit, sofern sie auf den neuen Seiten stehen sollen. Rechtstexte (Impressum, Datenschutz) prüfen Sie oder Ihr Anwalt. Wir erfinden keine Rechtsberatung.
+
 ## Ablauf in vier Schritten
 
 1. **Check und Paket.** Sie füllen den Website-Check aus oder sprechen 30 Minuten. Sie sehen den Preis, bevor Sie anzahlen.
-2. **Inhalte.** Wir übernehmen vorhandene Texte und Bilder. Was neu formuliert werden soll, klären wir vorher.
-3. **Aufbau und Weiterleitungen.** Die neue Website geht live. Alte Adressen leiten wir auf die neuen um.
+2. **Inhalte.** Wir übernehmen vorhandene Texte und Bilder. Was neu formuliert werden soll, klären wir vorher. Parallel sammeln wir die Zuordnung alt → neu für die Weiterleitungen.
+3. **Aufbau und Weiterleitungen.** Die neue Website geht live. Alte Adressen leiten wir auf die neuen um. Danach prüfen wir stichprobenartig, ob die wichtigsten alten Links ankommen.
 4. **Übergabe.** 30 Minuten Video-Call: KI-Einrichtung, Versionen, wie Sie selbst ändern. Optional danach [Betreuung und Hosting](/ratgeber/betreuung-und-hosting/) für 39 € netto im Monat.
 
-Lieferzeit Start: meist 2 bis 3 Wochen nach Erhalt der Inhalte. Individuell: meist 3 bis 5 Wochen.
+Lieferzeit Start: meist 2 bis 3 Wochen nach Erhalt der Inhalte. Individuell: meist 3 bis 5 Wochen. Warten auf Zugänge oder Freigaben verlängert die Zeit. Das liegt dann nicht am Bau selbst.
 
 ## Was mit Domain, E-Mail und Rankings passiert
 

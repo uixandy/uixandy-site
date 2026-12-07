@@ -9,17 +9,17 @@ updatedDate: 2026-12-08
 draft: false
 faq:
   - question: "Was kostet ein WordPress-Wartungsvertrag im Monat?"
-    answer: "Das steht in Ihrem Angebot, nicht hier als Marktpreis. Rechnen Sie Hosting, Lizenzen und die vereinbarte Pflegezeit zusammen. Zum Vergleich: Bei uns kostet optionale Betreuung und Hosting 39 Euro netto im Monat. Darin stecken Hosting, ein Technik-Check und laufende Inhaltsänderungen, die wir für Sie machen. Domain und E-Mail bleiben bei Ihnen. Mehr dazu unter Betreuung und Hosting."
-  - question: "Was kosten WordPress-Wartungsvertrag Kosten über zwölf Monate?"
-    answer: "Nehmen Sie den Monatsbetrag aus Ihrem Wartungsvertrag, addieren Sie Hosting, Domain und Premium-Lizenzen und rechnen Sie mal zwölf. So sehen Sie die Jahreskosten ohne erfundene Marktpreise. Unser Vergleich: einmalig Start 990 Euro oder Individuell 1.490 Euro netto, optional danach 39 Euro netto im Monat für Betreuung und Hosting. Aktuelle Beträge auf der Preisseite."
+    answer: "Das steht in Ihrem Angebot. Addieren Sie Hosting, Lizenzen und die vereinbarte Pflege. Unser Vergleichswert: 39 Euro netto im Monat für Betreuung und Hosting ohne WordPress-Plugin-Pflege, dafür mit laufenden Inhaltsänderungen von uns. Domain und E-Mail bleiben bei Ihnen."
+  - question: "Was kostet ein WordPress-Wartungsvertrag über zwölf Monate?"
+    answer: "Monatsbetrag mal zwölf, plus Hosting, Domain und Lizenzen. Keine erfundenen Marktpreise. Unser Vergleich: Start 990 Euro oder Individuell 1.490 Euro netto einmalig, optional 39 Euro netto im Monat danach. Aktuelle Beträge stehen auf der Preisseite."
   - question: "Was ist ein WordPress-Unterhaltsvertrag?"
-    answer: "Unterhaltsvertrag ist oft nur ein anderes Wort für Wartungs- oder Pflegevertrag: jemand hält die WordPress-Website laufend instand. Was genau enthalten ist, steht nur in Ihrem Vertrag. Prüfen Sie Updates, Sicherungen, Inhaltsänderungen und Notfälle getrennt."
-  - question: "Was bedeuten WordPress Wartung Kosten im Alltag?"
-    answer: "Neben Hosting und Domain oft Premium-Plugins oder Themes, Updates und jemanden, der prüft, ob nach dem Update noch alles läuft. Fehlt ein Vertrag, zahlen Sie mit eigener Zeit. Die Beträge unterscheiden sich stark. Entscheidend ist die Rechnung über zwölf Monate, nicht nur der Bau."
+    answer: "Meist dasselbe wie Wartung oder Pflege: laufende Instandhaltung der WordPress-Website. Der genaue Umfang steht nur in Ihrem Vertrag."
+  - question: "Was bedeuten WordPress Wartung Kosten?"
+    answer: "Die laufenden Kosten für Betrieb und Sicherheit: Hosting, Domain, Lizenzen, Updates und oft jemanden, der das übernimmt. Die Baukosten sind nur der Start. Die Beträge unterscheiden sich stark. Entscheidend ist die Rechnung über zwölf Monate."
   - question: "Was ist ein WordPress-Pflegevertrag?"
-    answer: "Ein Pflegevertrag regelt, wer Updates, Sicherungen und oft kleine Textänderungen übernimmt. Was genau drinsteht, steht in dem Vertrag Ihres Anbieters. Ohne klaren Umfang bleibt unklar, ob Sicherheit, Inhalte oder beides gemeint sind."
+    answer: "Die schriftliche Vereinbarung, wer Updates, Sicherungen und oft kleine Änderungen macht. Der genaue Umfang steht nur im Vertrag Ihres Anbieters."
   - question: "Was umfasst WordPress monatliche Wartung?"
-    answer: "Meist Updates für WordPress, Theme und Plugins, ein Blick auf Sicherungen und manchmal kleine Korrekturen. Premium-Lizenzen und größere Umbauten sind oft extra. Fragen Sie Ihren Anbieter nach einer Liste pro Monat und nach dem, was nicht enthalten ist."
+    answer: "Typisch Updates und ein Blick auf Sicherungen. Inhalte, Notfälle und Umbauten können extra sein. Lassen Sie sich eine monatliche Liste geben."
 ---
 
 Viele Inhaber sehen nur die Rechnung für die Domain. Die teure Seite kommt später: Updates, Plugins, die sich nicht vertragen, und jemand, der das alles im Blick behält.
@@ -124,32 +124,6 @@ Hosting für so eine Website kann sehr günstig starten. Domain und E-Mail bleib
 WordPress bleibt sinnvoll, wenn Sie einen großen Online-Shop brauchen, viele Redakteure mit Freigabeprozessen arbeiten oder stark auf ein bestimmtes Plugin-Ökosystem angewiesen sind. Dann ist die Pflege Teil des Systems.
 
 Für einen Salon, eine Praxis, eine Beratung oder ein Handwerksunternehmen mit 5 bis 30 Seiten ist die Frage oft eine andere: Wollen Sie jedes Jahr Zeit und Geld in Updates stecken, oder eine Website, die im Alltag einfach bleibt?
-
-## Häufige Fragen
-
-### Was kostet ein WordPress-Wartungsvertrag im Monat?
-
-Das steht in Ihrem Angebot. Addieren Sie Hosting, Lizenzen und die vereinbarte Pflege. Unser Vergleichswert: 39 € netto im Monat für [Betreuung und Hosting](/ratgeber/betreuung-und-hosting/) ohne WordPress-Plugin-Pflege, dafür mit laufenden Inhaltsänderungen von uns.
-
-### Was kosten WordPress-Wartungsvertrag Kosten im Jahr?
-
-Monatsbetrag × 12, plus Hosting, Domain und Lizenzen. Keine erfundenen Marktpreise. uixandy-Vergleich: Start 990 € oder Individuell 1.490 € netto einmalig, optional 39 € netto im Monat danach. Siehe [Preise](/preise/).
-
-### Was ist ein WordPress-Unterhaltsvertrag?
-
-Meist dasselbe wie Wartung oder Pflege: laufende Instandhaltung der WordPress-Website. Der genaue Umfang steht nur in Ihrem Vertrag.
-
-### Was bedeuten WordPress Wartung Kosten?
-
-Die laufenden Kosten für Betrieb und Sicherheit: Hosting, Domain, Lizenzen, Updates und oft jemanden, der das übernimmt. Die Baukosten sind nur der Start.
-
-### Was ist ein WordPress-Pflegevertrag?
-
-Die schriftliche Vereinbarung, wer Updates, Sicherungen und oft kleine Änderungen macht. Der genaue Umfang steht nur im Vertrag Ihres Anbieters.
-
-### Was umfasst WordPress monatliche Wartung?
-
-Typisch Updates und ein Blick auf Sicherungen. Inhalte, Notfälle und Umbauten können extra sein. Lassen Sie sich eine monatliche Liste geben.
 
 ## Nächster Schritt
 

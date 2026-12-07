@@ -6,6 +6,16 @@
   "trailingSlash": true,
   "regions": ["fra1"],
   "redirects": [
+    {
+      "source": "/ratgeber/website-check-was-er-entscheidet",
+      "destination": "/website-check/",
+      "permanent": true
+    },
+    {
+      "source": "/ratgeber/website-check-was-er-entscheidet/",
+      "destination": "/website-check/",
+      "permanent": true
+    },
     { "source": "/uber-mich", "destination": "/ueber-mich/", "permanent": true },
     { "source": "/uber-mich/", "destination": "/ueber-mich/", "permanent": true },
     { "source": "/leistungen", "destination": "/preise/", "permanent": true },

@@ -10,6 +10,11 @@
     "heading": "Kurz gesagt",
     "text": "Für kleine Unternehmen, die vor allem Texte, Bilder und Seiten pflegen, ist eine statische Website die bessere Alternative zu WordPress. Sie braucht keine Plugins und keine Datenbank, lädt deutlich schneller und muss nicht ständig aktualisiert werden. Geändert wird sie per Chat mit einer KI oder in einem einfachen Editor."
   },
+  "umzugLink": {
+    "text": "Wie ein WordPress-Umzug abläuft, was er kostet und warum Weiterleitungen dazugehören:",
+    "label": "WordPress-Website umziehen",
+    "href": "/ratgeber/wordpress-website-umziehen/"
+  },
   "compare": {
     "kicker": "Im Vergleich",
     "heading": "WordPress und uixandy nebeneinander",
@@ -93,7 +98,7 @@
     ]
   },
   "nudge": {
-    "text": "Texte und Bilder übernehmen wir. Was Ihr Umzug kostet, sehen Sie im Website-Check in 60 Sekunden.",
+    "text": "Texte, Bilder und Weiterleitungen übernehmen wir. Den Ablauf lesen Sie unter WordPress-Website umziehen. Was Ihr Umzug kostet, sehen Sie im Website-Check in 60 Sekunden.",
     "linkLabel": "Lieber erst 30 Minuten sprechen"
   },
   "cta": {
