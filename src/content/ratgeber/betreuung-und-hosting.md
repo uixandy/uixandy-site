@@ -5,10 +5,18 @@ answer: "Nein. Die Website läuft auch ohne Betreuung, in Ihrem eigenen Konto. D
 seoTitle: "Betreuung und Hosting für 39 €: Brauchen Sie das? | uixandy"
 seoDescription: "39 € netto im Monat: Hosting, Technik-Check und laufende Inhaltsänderungen von uns. Wann Selbst-Hosten reicht und warum Domain und E-Mail bei Ihnen bleiben."
 pubDate: 2026-11-30
+updatedDate: 2026-12-08
 draft: false
+faq:
+  - question: "Brauche ich Betreuung und Hosting?"
+    answer: "Nein. Die Website läuft auch ohne. Die 39 Euro netto im Monat sind optional: Wir hosten, prüfen einmal im Monat die Technik und übernehmen laufende Inhaltsänderungen. Domain und E-Mail bleiben bei Ihnen. Monatlich kündbar."
+  - question: "Was ist in den 39 Euro netto enthalten?"
+    answer: "Hosting der Website, ein monatlicher Technik- und Sicherheits-Check und laufende Inhaltsänderungen, die wir nach Ihrer kurzen Nachricht umsetzen. Umbauten, neue Funktionen, Domain und E-Mail sind nicht dabei."
+  - question: "Was kostet die Website ohne Betreuung?"
+    answer: "Den Bau zahlen Sie einmalig: Start 990 Euro oder Individuell 1.490 Euro netto. Hosting, Domain, E-Mail und Ihr KI-Abo zahlen Sie dann direkt bei den jeweiligen Anbietern. Aktuelle Pakete stehen auf der Preisseite."
 ---
 
-Nein, Betreuung und Hosting brauchen Sie nicht, damit die Website online bleibt. Sie können sie in Ihrem eigenen Konto hosten und Texte weiterhin per Chat ändern. Die 39 Euro netto im Monat sind die ruhige Variante, wenn Sie Hosting, den Technik-Check und laufende Inhaltsänderungen abgeben wollen. Sie schreiben uns kurz, was sich ändern soll. Den Rest erledigen wir. Domain und E-Mail-Postfach gehören nicht dazu. Beides bleibt bei Ihnen. Kündigen können Sie monatlich zum Monatsende, per E-Mail.
+**Kurz die Antwort:** Betreuung und Hosting brauchen Sie nicht, damit die Website online bleibt. Sie können sie in Ihrem eigenen Konto hosten und Texte weiterhin per Chat ändern. Die **39 € netto im Monat** sind die ruhige Variante: Wir hosten, prüfen einmal im Monat die Technik und übernehmen Ihre laufenden Inhaltsänderungen. Sie schreiben uns kurz, was sich ändern soll. Den Rest erledigen wir. Domain und E-Mail bleiben bei Ihnen. Monatlich kündbar. Details und der Bau-Preis stehen auf [Preise](/preise/). Wer WordPress-Pflege vergleicht, findet die Jahresrechnung unter [Was WordPress-Pflege kostet](/ratgeber/wordpress-pflege-kosten/).
 
 Dieser Beitrag erklärt das Angebot in Alltagssprache. Er ist keine Rechtsberatung. Was vertraglich gilt, steht in den [AGB](/agb/). Wenn sich Preis oder Leistung ändern, gilt die Seite [Preise](/preise/), nicht dieser Text.
 
