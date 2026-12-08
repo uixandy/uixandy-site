@@ -36,6 +36,36 @@
       "before": "WordPress mit Pagebuilder. Inhalte und Kampagnenseiten waren schwerfällig, jede Änderung brauchte Backend-Zugang.",
       "after": "Kompletter Neuaufbau ohne WordPress. SEO, SEA und GEO klar gegliedert. Texte, Referenzen und Angebote pflegt das Team selbst per Chat.",
       "placeholder": false
+    },
+    {
+      "name": "Wolfgang's Semmeleck",
+      "industry": "Bäckerei und Café",
+      "image": "/media/cases/wolfgangs-semmeleck.webp",
+      "imageAlt": "Startseite von Wolfgang's Semmeleck",
+      "url": "",
+      "before": "WordPress-Website. Für Änderungen an Öffnungszeiten, Sortiment oder Texten brauchte es immer jemanden mit Zugang zum Backend.",
+      "after": "Migration auf eine schnelle Website. Öffnungszeiten, Produkte und Texte pflegt das Team selbst.",
+      "placeholder": false
+    },
+    {
+      "name": "Arbeitsarzt Ispikoudis",
+      "industry": "Arbeitsmedizin, Zürich",
+      "image": "/media/cases/arbeitsarzt.webp",
+      "imageAlt": "Startseite der Praxis Arbeitsarzt Ispikoudis in Zürich",
+      "url": "",
+      "before": "Webflow-Website. Design und Struktur passten nicht mehr zur Praxis, Änderungen waren umständlich.",
+      "after": "Migration und Redesign. Leistungen, Praxisinfos und Terminwege sind klar gegliedert und lassen sich selbst aktualisieren.",
+      "placeholder": false
+    },
+    {
+      "name": "Dachdeckerei Thomas Meier",
+      "industry": "Spenglerei und Dachdeckerei",
+      "image": "/media/cases/dachdeckerei.webp",
+      "imageAlt": "Startseite der Spenglerei und Dachdeckerei Thomas Meier",
+      "url": "",
+      "before": "WordPress-Website. Inhalte und Referenzen waren schwer zu pflegen, das Design wirkte veraltet.",
+      "after": "Migration und Redesign. Leistungen, Referenzen und Kontaktwege sind klar aufgebaut. Änderungen macht das Team selbst.",
+      "placeholder": false
     }
   ],
   "cta": {
