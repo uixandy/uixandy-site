@@ -5,6 +5,7 @@ answer: "Ein Baukasten wie Jimdo oder Wix reicht, wenn Sie schnell eine einfache
 seoTitle: "Baukasten oder eigene Website für den Betrieb | uixandy"
 seoDescription: "Jimdo, Wix oder eine eigene Website: Worauf kleine Betriebe achten sollten, bevor das Abo weiterläuft und ein späterer Umzug neu aufgebaut werden muss."
 pubDate: 2026-11-23
+updatedDate: 2026-12-13
 draft: false
 ---
 
@@ -83,6 +84,8 @@ WordPress ist ein dritter Weg, mit anderen laufenden Kosten. Mehr dazu im Beitra
 2. Rechnen Sie das Abo auf drei Jahre. Zählen Sie Domain, E-Mail und Zusatzpakete dazu.
 3. Sichern Sie Texte, Bilder und die Liste Ihrer Seitenadressen, bevor Sie einen Vertrag beenden. Prüfen Sie in der Hilfe, was mit den E-Mails passiert.
 4. Wenn Sie wechseln, lassen Sie alte Adressen dauerhaft weiterleiten.
+
+Liegt die Seite bei Webflow, steht der Ablauf extra im Beitrag [Von Webflow umziehen](/ratgeber/von-webflow-umziehen/): was der Export mitnimmt, was bei Webflow bleibt, und wie wir uixandy.com im November 2026 selbst umgezogen haben.
 
 Ob Start oder Individuell zu Ihnen passt, sehen Sie im [Website-Check](/website-check/) in etwa 60 Sekunden. Wie die Pflege per Chat im Alltag aussieht, steht unter [So funktioniert's](/so-funktionierts/) und im Beitrag [Website-Texte selbst ändern](/ratgeber/website-texte-selbst-aendern/).
 
