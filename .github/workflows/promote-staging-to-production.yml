@@ -1,0 +1,86 @@
+# Safety net: Production Branch is staging (set 2026-12-14). Pushes to staging
+# should create Production for www. If Vercel only builds a Preview, this workflow
+# promotes that READY Preview to Production (see Dec 8/13 publish logs).
+#
+# Required secrets on uixandy/uixandy-site:
+#   VERCEL_TOKEN       – https://vercel.com/account/tokens (account on team wowdesign)
+#   VERCEL_ORG_ID      – team_wy6OFjcs43gC7Uk4BIgkXuQr
+#   VERCEL_PROJECT_ID  – prj_IvaB5Ajn9Dk6hN1H6VbaPsN09Zl4
+name: Promote staging Preview to Production
+
+on:
+  push:
+    branches: [staging]
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: "Optional commit SHA to promote (defaults to the push SHA)"
+        required: false
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Find READY Preview and promote
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          SHA: ${{ inputs.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          if [ -z "${VERCEL_TOKEN:-}" ] || [ -z "${VERCEL_ORG_ID:-}" ] || [ -z "${VERCEL_PROJECT_ID:-}" ]; then
+            echo "::error::Missing VERCEL_TOKEN, VERCEL_ORG_ID, or VERCEL_PROJECT_ID secrets."
+            exit 1
+          fi
+
+          echo "Looking for deployments for SHA $SHA"
+          URL=""
+          for i in $(seq 1 40); do
+            RESP=$(curl -sS -H "Authorization: Bearer $VERCEL_TOKEN" \
+              "https://api.vercel.com/v6/deployments?projectId=${VERCEL_PROJECT_ID}&teamId=${VERCEL_ORG_ID}&limit=30")
+            EVAL=$(python3 -c '
+import json, os, sys
+sha = os.environ["SHA"]
+data = json.loads(sys.stdin.read())
+preview = None
+has_prod = False
+for d in data.get("deployments", []):
+    meta = d.get("meta") or {}
+    dsha = meta.get("githubCommitSha") or ""
+    if not (dsha == sha or dsha.startswith(sha[:7])):
+        continue
+    if d.get("state") != "READY":
+        continue
+    if d.get("target") == "production":
+        has_prod = True
+    else:
+        preview = "https://" + d["url"]
+if has_prod:
+    print("ALREADY_PRODUCTION")
+elif preview:
+    print(preview)
+else:
+    print("")
+' <<<"$RESP")
+
+            if [ "$EVAL" = "ALREADY_PRODUCTION" ]; then
+              echo "SHA already on Production."
+              exit 0
+            fi
+            if [ -n "$EVAL" ]; then
+              URL="$EVAL"
+              echo "Found Preview $URL"
+              break
+            fi
+            echo "try $i: Preview not READY yet"
+            sleep 10
+          done
+
+          if [ -z "$URL" ]; then
+            echo "::error::No READY Preview found for $SHA"
+            exit 1
+          fi
+
+          npx --yes vercel@latest promote "$URL" --token "$VERCEL_TOKEN" --scope wowdesign --yes

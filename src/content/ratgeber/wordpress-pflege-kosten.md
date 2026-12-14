@@ -1,17 +1,19 @@
 ---
-title: "WordPress-Pflege: Was kostet die Website im Jahr wirklich?"
-description: "Updates, Plugins, Agentur und Hosting: Was eine WordPress-Website im Alltag kostet und wann ein anderer Aufbau günstiger und ruhiger ist."
+title: "WordPress-Pflege Kosten: Was kostet die Website im Jahr wirklich?"
+description: "WordPress-Pflege Kosten und Wartungsvertrag: Updates, Plugins, Agentur und Hosting. Was im Jahr anfällt und wann ein anderer Aufbau ruhiger ist."
 answer: "Neben Hosting und Domain kommen bei WordPress oft laufende Kosten für Updates, Premium-Plugins und jemanden, der sich darum kümmert. Viele kleine Betriebe zahlen dafür monatlich oder zahlen mit eigener Zeit. Eine Website ohne Plugins und ohne Datenbank spart genau diese Dauerbaustelle und lässt sich per Chat pflegen."
-seoTitle: "WordPress-Pflege Kosten: Was zahlt man im Jahr? | uixandy"
-seoDescription: "Was WordPress-Pflege wirklich kostet: Updates, Plugins, Agentur und Hosting. Und wann eine Website ohne WordPress günstiger und einfacher ist."
+seoTitle: "WordPress-Pflege Kosten & Wartungsvertrag: Was zahlt man im Jahr?"
+seoDescription: "WordPress-Pflege Kosten und Wartungsvertrag klar gerechnet: Updates, Plugins, Agentur, Hosting. Plus Vergleich mit 39 € Betreuung ohne Plugin-Zoo."
 pubDate: 2026-11-17
-updatedDate: 2026-12-08
+updatedDate: 2026-12-14
 draft: false
 faq:
   - question: "Was kostet ein WordPress-Wartungsvertrag im Monat?"
     answer: "Das steht in Ihrem Angebot. Addieren Sie Hosting, Lizenzen und die vereinbarte Pflege. Unser Vergleichswert: 39 Euro netto im Monat für Betreuung und Hosting ohne WordPress-Plugin-Pflege, dafür mit laufenden Inhaltsänderungen von uns. Domain und E-Mail bleiben bei Ihnen."
   - question: "Was kostet ein WordPress-Wartungsvertrag über zwölf Monate?"
     answer: "Monatsbetrag mal zwölf, plus Hosting, Domain und Lizenzen. Keine erfundenen Marktpreise. Unser Vergleich: Start 990 Euro oder Individuell 1.490 Euro netto einmalig, optional 39 Euro netto im Monat danach. Aktuelle Beträge stehen auf der Preisseite."
+  - question: "Was sind WordPress-Pflege Kosten im Jahr?"
+    answer: "Addieren Sie zwölf Monate Wartung oder Pflege, Hosting, Domain und alle Premium-Lizenzen. Dazu Ihre eigene Zeit, falls Sie Updates selbst machen. Die Baukosten zählen nicht in diese Jahresrechnung. Unser Vergleich ohne WordPress: optional 39 Euro netto im Monat für Betreuung und Hosting."
   - question: "Was ist ein WordPress-Unterhaltsvertrag?"
     answer: "Meist dasselbe wie Wartung oder Pflege: laufende Instandhaltung der WordPress-Website. Der genaue Umfang steht nur in Ihrem Vertrag."
   - question: "Was bedeuten WordPress Wartung Kosten?"
@@ -22,7 +24,7 @@ faq:
     answer: "Typisch Updates und ein Blick auf Sicherungen. Inhalte, Notfälle und Umbauten können extra sein. Lassen Sie sich eine monatliche Liste geben."
 ---
 
-Viele Inhaber sehen nur die Rechnung für die Domain. Die teure Seite kommt später: Updates, Plugins, die sich nicht vertragen, und jemand, der das alles im Blick behält.
+Viele Inhaber sehen nur die Rechnung für die Domain. Die teure Seite kommt später: Updates, Plugins, die sich nicht vertragen, und jemand, der das alles im Blick behält. Genau das meinen Suchen nach **WordPress-Pflege Kosten** und **WordPress-Wartungsvertrag Kosten**.
 
 ## WordPress-Wartungsvertrag Kosten: Die kurze Antwort
 
@@ -33,6 +35,17 @@ Einen festen Marktpreis für „WordPress-Wartungsvertrag Kosten“ nennen wir n
 3. plus Premium-Plugins und Themes (Jahreslizenz)
 
 Zum Vergleich unsere eigenen Zahlen auf [Preise](/preise/): einmalig Start 990 € oder Individuell 1.490 € netto. Optional danach [Betreuung und Hosting](/ratgeber/betreuung-und-hosting/) für **39 € netto im Monat** (Hosting, Technik-Check, laufende Inhaltsänderungen von uns). Domain und E-Mail bleiben bei Ihnen. Das ist kein WordPress-Wartungsvertrag, sondern die laufende Betreuung einer Website ohne Plugin-Updates.
+
+## WordPress-Pflege Kosten: Was in die Jahresrechnung gehört
+
+„WordPress-Pflege Kosten“ sind selten eine einzelne Position auf der Rechnung. Meist stecken mehrere Posten dahinter:
+
+- **Wartung oder Pflegevertrag** (Monatspauschale oder Stunden)
+- **Hosting** und **Domain**
+- **Premium-Plugins und Themes** (oft Jahreslizenz)
+- **Ihre Zeit**, wenn Sie Updates und Backups selbst machen
+
+Rechnen Sie diese Posten über zwölf Monate. So vergleichen Sie Angebote fair, egal ob das Blatt „Wartung“, „Pflege“ oder „Unterhalt“ heißt. Wer nur den Monatspreis des Vertrags sieht, unterschätzt die echte Belastung.
 
 ## WordPress-Unterhaltsvertrag: Was das Wort meint
 
@@ -100,7 +113,7 @@ Die Summe ist Ihre echte monatliche Wartung. Mal zwölf ergibt das Jahresbild.
 | Domain und E-Mail | meist separat | bleiben bei Ihnen, nicht im Monatspreis |
 | Inhaltsänderungen im Alltag | oft Agentur-Mail oder Backend | per Chat selbst, oder wir bei gebuchter Betreuung |
 
-Stand der uixandy-Preise: Seite [Preise](/preise/), 8. Dezember 2026. WordPress-Spalte: keine erfundenen Marktpreise, nur die Methode mit Ihren Belegen. Laufende Betreuung ohne WordPress-Plugin-Pflege: [Betreuung und Hosting](/ratgeber/betreuung-und-hosting/).
+Stand der uixandy-Preise: Seite [Preise](/preise/), 14. Dezember 2026. WordPress-Spalte: keine erfundenen Marktpreise, nur die Methode mit Ihren Belegen. Laufende Betreuung ohne WordPress-Plugin-Pflege: [Betreuung und Hosting](/ratgeber/betreuung-und-hosting/).
 
 ## Was Sie wirklich vergleichen sollten
 
@@ -133,5 +146,6 @@ Wenn Sie unsicher sind, was bei Ihrer aktuellen Website anfällt: Machen Sie den
 
 - Patchstack: [State of WordPress Security in 2024](https://patchstack.com/whitepaper/state-of-wordpress-security-in-2024/) (Zahlen für 2023)
 - WordPress.org: [About Plugins](https://wordpress.org/plugins/) (Erweiterungen als Teil des Ökosystems)
-- uixandy, [Preise](/preise/): Start 990 €, Individuell 1.490 €, Betreuung und Hosting 39 € netto pro Monat (Stand 8. Dezember 2026)
+- uixandy, [Preise](/preise/): Start 990 €, Individuell 1.490 €, Betreuung und Hosting 39 € netto pro Monat (Stand 14. Dezember 2026)
 - uixandy, [Betreuung und Hosting](/ratgeber/betreuung-und-hosting/)
+- uixandy, [WordPress-Website umziehen](/ratgeber/wordpress-website-umziehen/) (wenn die Pflege teurer ist als ein klarer Neuanfang)
