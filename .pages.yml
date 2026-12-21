@@ -458,6 +458,13 @@ content:
               - { name: text, label: Einleitungstext, type: text }
               - { name: label, label: Linktext, type: string }
               - { name: href, label: Linkziel, type: string }
+          - name: pflegeLink
+            label: Link zum Pflege-Kosten-Ratgeber
+            type: object
+            fields:
+              - { name: text, label: Einleitungstext, type: text }
+              - { name: label, label: Linktext, type: string }
+              - { name: href, label: Linkziel, type: string }
           - name: fit
             label: Bereich Wann WordPress besser passt
             type: object
@@ -699,6 +706,13 @@ content:
         fields:
           - { name: hero, component: pageHero }
           - { name: emptyText, label: Text wenn noch keine Beiträge, type: string }
+          - name: pflegeLink
+            label: Link zum Pflege-Kosten-Ratgeber
+            type: object
+            fields:
+              - { name: text, label: Einleitungstext, type: text }
+              - { name: label, label: Linktext, type: string }
+              - { name: href, label: Linkziel, type: string }
           - { name: readMoreLabel, label: Link-Text Weiterlesen, type: string }
           - name: cta
             label: Abschluss-Bereich (Übersicht und alle Beiträge)

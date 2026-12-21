@@ -38,6 +38,14 @@ const seo = resolveSeo(page);
         </p>
       )
     }
+    {
+      page.pflegeLink && (
+        <p class="umzug-link" data-reveal>
+          {page.pflegeLink.text}{" "}
+          <a href={page.pflegeLink.href}>{page.pflegeLink.label}</a>
+        </p>
+      )
+    }
   </Section>
 
   <Section id="vergleich">

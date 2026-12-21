@@ -8,6 +8,10 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) => !/\/(style-guide|danke|agb|datenschutz)\//.test(page),
+      serialize(item) {
+        item.lastmod = new Date().toISOString();
+        return item;
+      },
     }),
   ],
 });

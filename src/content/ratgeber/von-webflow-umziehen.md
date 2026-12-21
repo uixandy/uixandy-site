@@ -5,6 +5,7 @@ answer: "Ein Umzug von Webflow lohnt sich, wenn die Website bleiben soll, das la
 seoTitle: "Von Webflow umziehen: Was mitkommt | uixandy"
 seoDescription: "Wann sich ein Umzug von Webflow lohnt, was der Export mitnimmt und was nicht. So sind wir mit uixandy.com im November 2026 selbst umgezogen."
 pubDate: 2026-12-13
+updatedDate: 2026-12-21
 draft: false
 faq:
   - question: "Wann lohnt sich ein Umzug von Webflow?"
@@ -32,7 +33,7 @@ Nicht, weil ein anderes Werkzeug neuer klingt. Sondern wenn einer dieser Punkte 
 
 Bleiben Sie, wenn Sie den Editor gern und oft nutzen. Ein Umstieg aus Prinzip spart nichts. Rechnen Sie drei Jahre, nicht den ersten Monat: beide Pläne, die Domain, und wo die E-Mails liegen. Den Preis in Ihrem Webflow-Konto setzen wir hier nicht ein. Tarife ändern sich, und Ihr Plan ist nicht unserer.
 
-Den Vergleich mit Jimdo und Wix lesen Sie unter [Baukasten oder eigene Website](/ratgeber/baukasten-oder-eigene-website/).
+Den Vergleich mit Jimdo und Wix lesen Sie unter [Baukasten oder eigene Website](/ratgeber/baukasten-oder-eigene-website/). Schritt für Schritt, mit Domain und E-Mail: [Von Wix oder Jimdo umziehen](/ratgeber/von-wix-oder-jimdo-umziehen/).
 
 ## Was nimmt der Export mit, und was bleibt liegen?
 
@@ -91,7 +92,7 @@ Nicht: Shop, Mitgliederbereich, viele Freigaben, oder Sie arbeiten jede Woche ge
 3. Kündigen Sie das Veröffentlichen nicht, bevor die neue Seite unter Ihrer Domain antwortet.
 4. Machen Sie den [Website-Check](/website-check/). In etwa einer Minute sehen Sie Start oder Individuell.
 
-Jimdo und Wix stehen unter [Baukasten oder eigene Website](/ratgeber/baukasten-oder-eigene-website/). Die Beträge stehen auf [Preise](/preise/).
+Jimdo und Wix stehen unter [Baukasten oder eigene Website](/ratgeber/baukasten-oder-eigene-website/) und unter [Von Wix oder Jimdo umziehen](/ratgeber/von-wix-oder-jimdo-umziehen/). Die Beträge stehen auf [Preise](/preise/).
 
 ## Quellen
 
