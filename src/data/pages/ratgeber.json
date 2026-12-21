@@ -7,11 +7,6 @@
     "lead": "Ehrlich und verständlich erklärt: WordPress-Pflege und Kosten, Umzug, und ob Betreuung und Hosting für 39 € netto im Monat für Sie Sinn ergibt. Für Unternehmerinnen und Unternehmer, die keine Lust auf Technik-Kauderwelsch haben."
   },
   "emptyText": "Die ersten Beiträge erscheinen in Kürze.",
-  "pflegeLink": {
-    "text": "Was WordPress-Pflege Kosten und ein Wartungsvertrag im Jahr bedeuten:",
-    "label": "WordPress-Pflege Kosten",
-    "href": "/ratgeber/wordpress-pflege-kosten/"
-  },
   "readMoreLabel": "Weiterlesen",
   "cta": {
     "heading": "Eine Website, die Sie per Chat pflegen?",

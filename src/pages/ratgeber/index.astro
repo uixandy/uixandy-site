@@ -16,17 +16,6 @@ const posts = await getPublishedRatgeber();
 <BaseLayout title={seo.title} description={seo.description} ogImage={seo.ogImage}>
   <PageHero kicker={page.hero.kicker} heading={page.hero.heading} lead={page.hero.lead} />
 
-  {
-    page.pflegeLink && (
-      <Section flush="top" narrow>
-        <p class="pflege-link" data-reveal>
-          {page.pflegeLink.text}{" "}
-          <a href={page.pflegeLink.href}>{page.pflegeLink.label}</a>
-        </p>
-      </Section>
-    )
-  }
-
   <Section flush="top">
     {
       posts.length ? (
@@ -59,18 +48,6 @@ const posts = await getPublishedRatgeber();
 </BaseLayout>
 
 <style>
-  .pflege-link {
-    margin: 0 0 var(--ux-space-6);
-    font-size: var(--ux-text-lg);
-  }
-
-  .pflege-link a {
-    font-weight: 700;
-    color: var(--ux-teal-ink);
-    text-decoration: underline;
-    text-underline-offset: 0.15em;
-  }
-
   .posts {
     list-style: none;
     margin: 0;
