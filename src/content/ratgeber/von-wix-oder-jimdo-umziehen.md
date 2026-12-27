@@ -5,6 +5,7 @@ answer: "Von Wix oder Jimdo umziehen heißt: Texte und Bilder sichern, die Websi
 seoTitle: "Von Wix oder Jimdo umziehen: Domain und E-Mail | uixandy"
 seoDescription: "Von Wix oder Jimdo umziehen: Inhalte sichern, Domain und E-Mail mitnehmen, alte Adressen weiterleiten. Ablauf, Kosten und worauf Sie vor der Kündigung achten."
 pubDate: 2026-12-20
+updatedDate: 2026-12-27
 draft: false
 faq:
   - question: "Kann ich meine Wix- oder Jimdo-Website als Datei mitnehmen?"
@@ -91,7 +92,7 @@ Nicht: Shop, Mitgliederbereich, oder Sie bleiben gern im Editor und das Abo ist 
 3. Lassen Sie die neue Website bauen. Kündigen Sie erst, wenn sie unter Ihrer Domain antwortet.
 4. Machen Sie den [Website-Check](/website-check/). In etwa einer Minute sehen Sie Start oder Individuell.
 
-Die Beträge stehen auf [Preise](/preise/). Ob ein Baukasten für Sie noch reicht, steht unter [Baukasten oder eigene Website](/ratgeber/baukasten-oder-eigene-website/).
+Die Beträge stehen auf [Preise](/preise/). Ob ein Baukasten für Sie noch reicht, steht unter [Baukasten oder eigene Website](/ratgeber/baukasten-oder-eigene-website/). Festpreis oder Stundensatz steht unter [Was kostet ein Website-Umzug?](/ratgeber/was-kostet-ein-website-umzug/).
 
 ## Quellen
 

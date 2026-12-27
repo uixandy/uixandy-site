@@ -5,7 +5,7 @@ answer: "Ein WordPress-Umzug heißt: Inhalte übernehmen, neue Website aufbauen 
 seoTitle: "WordPress-Website umziehen: Ablauf und Kosten | uixandy"
 seoDescription: "WordPress umziehen lassen: Ablauf, Festpreis ab 990 € netto inkl. Weiterleitungen, Rankings behalten. Was Sie tun und was wir übernehmen."
 pubDate: 2026-12-08
-updatedDate: 2026-12-08
+updatedDate: 2026-12-27
 draft: false
 faq:
   - question: "Was kostet ein WordPress-Umzug bei uixandy?"
@@ -67,7 +67,7 @@ Weiterleitungen sind immer dabei. Ein Umzug von bis zu 10 Seiten (Texte, Bilder,
 | Ab 11 Seiten und/oder genau eine Zusatzfunktion | Individuell | 1.490 € |
 | Ab zwei Zusatzfunktionen oder unklarer Umfang | Gespräch | nach Gespräch |
 
-Zusatzfunktion heißt zum Beispiel Blog, Stellen, weitere Sprachen, Termine, Rechner oder Login. Online-Shops machen wir bewusst nicht. Details und Anzahlung stehen auf [Preise](/preise/). Ob Start oder Individuell passt, sehen Sie im [Website-Check](/website-check/).
+Zusatzfunktion heißt zum Beispiel Blog, Stellen, weitere Sprachen, Termine, Rechner oder Login. Online-Shops machen wir bewusst nicht. Details und Anzahlung stehen auf [Preise](/preise/). Ob Start oder Individuell passt, sehen Sie im [Website-Check](/website-check/). Festpreis oder Stundensatz im Vergleich steht unter [Was kostet ein Website-Umzug?](/ratgeber/was-kostet-ein-website-umzug/).
 
 ## Was wir von Ihnen brauchen
 
