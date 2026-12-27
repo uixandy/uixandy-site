@@ -5,7 +5,7 @@ answer: "Ein Umzug von Webflow lohnt sich, wenn die Website bleiben soll, das la
 seoTitle: "Von Webflow umziehen: Was mitkommt | uixandy"
 seoDescription: "Wann sich ein Umzug von Webflow lohnt, was der Export mitnimmt und was nicht. So sind wir mit uixandy.com im November 2026 selbst umgezogen."
 pubDate: 2026-12-13
-updatedDate: 2026-12-21
+updatedDate: 2026-12-27
 draft: false
 faq:
   - question: "Wann lohnt sich ein Umzug von Webflow?"
@@ -92,7 +92,7 @@ Nicht: Shop, Mitgliederbereich, viele Freigaben, oder Sie arbeiten jede Woche ge
 3. Kündigen Sie das Veröffentlichen nicht, bevor die neue Seite unter Ihrer Domain antwortet.
 4. Machen Sie den [Website-Check](/website-check/). In etwa einer Minute sehen Sie Start oder Individuell.
 
-Jimdo und Wix stehen unter [Baukasten oder eigene Website](/ratgeber/baukasten-oder-eigene-website/) und unter [Von Wix oder Jimdo umziehen](/ratgeber/von-wix-oder-jimdo-umziehen/). Die Beträge stehen auf [Preise](/preise/).
+Jimdo und Wix stehen unter [Baukasten oder eigene Website](/ratgeber/baukasten-oder-eigene-website/) und unter [Von Wix oder Jimdo umziehen](/ratgeber/von-wix-oder-jimdo-umziehen/). Die Beträge stehen auf [Preise](/preise/). Festpreis oder Stundensatz steht unter [Was kostet ein Website-Umzug?](/ratgeber/was-kostet-ein-website-umzug/).
 
 ## Quellen
 
